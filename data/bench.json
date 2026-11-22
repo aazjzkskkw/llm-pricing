@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-21 09:22 UTC",
- "cutoff": "2024-11-21",
+ "updated_at": "2026-11-22 09:29 UTC",
+ "cutoff": "2024-11-22",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -3102,7 +3102,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-11-21",
-     "old": false
+     "old": true
     },
     {
      "model": "Llama-4-Maverick-17B-128E-Instruct",
@@ -3186,7 +3186,7 @@
     }
    ],
    "latest": "2025-12-01",
-   "old_count": 8,
+   "old_count": 9,
    "frontier_models": [],
    "frontier_count": 0,
    "recent_frontier_models": [],
@@ -8046,7 +8046,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-11-21",
-     "old": false
+     "old": true
     },
     {
      "model": "Meta-Llama-3-70B-Instruct",
@@ -8340,7 +8340,7 @@
     }
    ],
    "latest": "2026-11-18",
-   "old_count": 44,
+   "old_count": 45,
    "frontier_models": [
     "gpt-6-astra",
     "qwen3.8-max",
@@ -14876,7 +14876,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-11-21",
-     "old": false
+     "old": true
     },
     {
      "model": "qwen2.5-32b-instruct",
@@ -15520,7 +15520,7 @@
     }
    ],
    "latest": "2026-11-18",
-   "old_count": 62,
+   "old_count": 63,
    "frontier_models": [
     "gpt-6-astra",
     "qwen3.8-max",

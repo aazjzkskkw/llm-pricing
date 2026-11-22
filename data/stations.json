@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-11-21 09:22 UTC",
+ "updated_at": "2026-11-22 09:29 UTC",
  "credit": "https://ytzzjx.github.io/",
- "count": 89,
+ "count": 88,
  "stations": [
   {
    "name": "少十元",
@@ -198,20 +198,6 @@
    "updated": "2026-10-28",
    "status": "open",
    "type": "charity"
-  },
-  {
-   "name": "Nini-API",
-   "url": "https://x1.ninijoker-api.com/sign-up",
-   "kind": "付费站 / 注册送 10 刀（进群绑定）",
-   "summary": "付费站，注册进群绑定送 10 刀（用户提供）。分组倍率公开，低价组多为按次计费（deepseek-v4.1-flash、glm-5.2 均 0.015/次）；站方公告 kiro 特价号池已死并已调价。",
-   "signup": "注册进群绑定送 10 刀（用户提供）",
-   "checkin": "未提供",
-   "models": "低价组按次计费：deepseek-v4-pro 与 v4.1-flash 0.015/次、glm-5.2 0.03/次、glm-5.3 / 5.3-flash 0.01-0.03/次、kimi-k2.7 / k2.6 0.02/次、minimax-m3、qwen3.8-max；另有 Claude / GPT / Gemini / Grok 等分组",
-   "entry": "邮箱注册，需邮箱验证（走邀请链接）；注册后进群绑定送 10 刀（用户提供）。",
-   "caveat": "付费站。注册赠送为用户提供，以站内实际显示为准。站方公告 kiro 特价号池已死并已调价，倍率随时可能变，以站内模型广场为准。",
-   "updated": "2026-10-27",
-   "status": "open",
-   "type": "paid"
   },
   {
    "name": "秋刀鱼",
