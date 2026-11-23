@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-22 09:29 UTC",
- "cutoff": "2024-11-22",
+ "updated_at": "2026-11-23 10:27 UTC",
+ "cutoff": "2024-11-23",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -5986,6 +5986,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-08-12",
+     "old": false
+    },
+    {
+     "model": "muse-ember-1.0",
+     "score": 98.9,
+     "org": "Meta AI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": null,
      "old": false
     },
     {
