@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-23 10:27 UTC",
- "cutoff": "2024-11-23",
+ "updated_at": "2026-11-24 12:09 UTC",
+ "cutoff": "2024-11-24",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -201,6 +201,18 @@
      "ARC-2": 95.8,
      "GPQA": 96.8,
      "SimpleQA": 78.5,
+     "old": false,
+     "recent_frontier": false
+    },
+    {
+     "model": "qwen4-max",
+     "org": "Alibaba",
+     "released": "2026-11-16",
+     "n": 4,
+     "FMath": 78.6,
+     "AIME": 100.0,
+     "GPQA": 94.0,
+     "SimpleQA": 54.1,
      "old": false,
      "recent_frontier": false
     },
@@ -4849,6 +4861,16 @@
      "old": false
     },
     {
+     "model": "qwen4-max",
+     "score": 78.6,
+     "org": "Alibaba",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-16",
+     "old": false
+    },
+    {
      "model": "gpt-5.4-2026-03-05",
      "score": 78.6,
      "org": "OpenAI",
@@ -5719,6 +5741,16 @@
    ],
    "rows": [
     {
+     "model": "qwen4-max",
+     "score": 100.0,
+     "org": "Alibaba",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-16",
+     "old": false
+    },
+    {
      "model": "gemini-4-neon",
      "score": 100.0,
      "org": "Google DeepMind",
@@ -5995,7 +6027,7 @@
      "agent": null,
      "pass4": null,
      "cost": null,
-     "released": null,
+     "released": "2026-11-09",
      "old": false
     },
     {
@@ -12839,6 +12871,16 @@
      "old": false
     },
     {
+     "model": "qwen4-max",
+     "score": 94.0,
+     "org": "Alibaba",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-16",
+     "old": false
+    },
+    {
      "model": "grok-4.6",
      "score": 94.0,
      "org": "xAI",
@@ -16434,6 +16476,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-05-19",
+     "old": false
+    },
+    {
+     "model": "qwen4-max",
+     "score": 54.1,
+     "org": "Alibaba",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-16",
      "old": false
     },
     {

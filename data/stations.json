@@ -1,8 +1,50 @@
 {
- "updated_at": "2026-11-23 10:27 UTC",
+ "updated_at": "2026-11-24 12:09 UTC",
  "credit": "https://ytzzjx.github.io/",
- "count": 89,
+ "count": 92,
  "stations": [
+  {
+   "name": "TheFirstSnow",
+   "url": "https://thefirstsnow.top/sign-up",
+   "kind": "公益站 / 注册送 2.5 元 / 签到 0.5",
+   "summary": "公益站，注册送 2.5 元、签到 0.5（均为用户提供）。邮箱注册，需邮箱验证，仅限 QQ 邮箱（QQ号@qq.com，站方公告）。公开价目 17 个模型，default 1 倍、开业福利组 0.5 倍，额度按美元显示。",
+   "signup": "2.5 元（用户提供；站方公告写 2 元）",
+   "checkin": "0.5（用户提供）",
+   "models": "17 个模型，default 1 倍、开业福利组 0.5 倍；含 gemini-4-argon / 3.8-flash、claude-opus-5-5 / 4-6、gpt-6.2-astra / 6.2-sol / 6.1-sol、deepseek-v4.1-flash",
+   "entry": "邮箱注册，需邮箱验证，仅限 QQ 邮箱（QQ号@qq.com，走邀请链接）。",
+   "caveat": "注册赠送 2.5 元与签到 0.5 为用户提供，以站内实际发放为准；站方公告写注册得 2 元，与用户口径不一致，以用户为准。站方要求仅限 QQ 邮箱注册（QQ号@qq.com）。分组倍率与推广活动以站内公告为准，可能随时调整。",
+   "updated": "2026-11-24",
+   "status": "open",
+   "type": "charity"
+  },
+  {
+   "name": "Zenshi",
+   "url": "https://zenshi.pages.dev/login?invite=HFB6B9DV&next=/forum",
+   "kind": "公益社区 / 每日登录抽奖 / 发帖额外额度",
+   "summary": "公益社区，Faiths GO 的配套社区（也列有 LULUX Labs 生态）。每日登录抽奖、发帖额外额度（均为用户提供）；页面实测每日首帖 +¥3，自动发给已绑定的 FaithsGo 账户，每个北京时间自然日限领一次。",
+   "signup": "每日登录抽奖（用户提供，金额以站内为准）",
+   "checkin": "发帖额外额度；页面实测每日首帖 +¥3（用户提供/实测）",
+   "models": "社区站，不直接提供 API 模型调用；奖励发往已绑定的 FaithsGo 账户",
+   "entry": "邀请链接登录注册（带邀请参数 invite=HFB6B9DV）；领奖需先绑定 FaithsGo 账户。",
+   "caveat": "每日登录抽奖与发帖额外额度为用户提供，抽奖金额与规则以站内为准。每日首帖 +¥3 为页面实测：需发布并通过审核、且已绑定 FaithsGo 账户，每个北京时间自然日限领一次。奖励细则可能调整，以站内公告为准。",
+   "updated": "2026-11-24",
+   "status": "open",
+   "type": "charity"
+  },
+  {
+   "name": "Faiths GO",
+   "url": "https://faithsgo.pages.dev/",
+   "kind": "公益站 / 注册送 10 / 签到 5 / 抽奖 5-100 / 加群绑定",
+   "summary": "公益站，注册送 10，签到 5，抽奖 5-100，国模正价（均为用户提供）。需加 QQ 群 732249109 绑定后才能使用（用户提供）。邮箱注册，需邮箱验证；额度按人民币显示。",
+   "signup": "走邀请链接注册送 10（用户提供）",
+   "checkin": "5（用户提供）",
+   "models": "19 个模型，default 与 vip 两组均 1 倍，国模正价（用户提供）；含 gpt-6.1-sol / 6-luna、gemini-4-c / 4-h / 3.8-flash、deepseek-v4-pro / v4.1-flash、glm-5.3 / 5.3-flash、kimi-k3 / k3.1-pro、grok-4.7 等",
+   "entry": "邮箱注册，需邮箱验证（走邀请链接）；加 QQ 群 732249109 生成验证码后 @FaithsGo 发送完成绑定。",
+   "caveat": "注册赠送、签到、抽奖与国模正价均为用户提供，以站内和群内实际发放为准。站内页面另有「注册送 ¥5、每日签到送 ¥5、邀请 ¥50/人」的口径，与用户提供的 10 不一致，以用户口径为准；抽奖 5-100 的具体规则以站内为准。需加 QQ 群 732249109 完成绑定，退群后验证自动失效。",
+   "updated": "2026-11-24",
+   "status": "open",
+   "type": "charity"
+  },
   {
    "name": "易辞寻",
    "url": "https://acf.xydaim.cn/sign-up",
