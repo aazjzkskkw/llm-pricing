@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-24 12:09 UTC",
- "cutoff": "2024-11-24",
+ "updated_at": "2026-11-25 10:58 UTC",
+ "cutoff": "2024-11-25",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -19417,6 +19417,15 @@
      "old": false
     },
     {
+     "model": "deepseek-ai/DeepSeek-V4-Flash",
+     "hall": 6.4,
+     "fact": 93.6,
+     "answer": 97.7,
+     "words": 64.8,
+     "released": "2026-04-24",
+     "old": false
+    },
+    {
      "model": "openai/gpt-6-sol",
      "hall": 6.5,
      "fact": 93.5,
@@ -19552,6 +19561,15 @@
      "old": false
     },
     {
+     "model": "zai-org/GLM-5.3-Flash",
+     "hall": 8.5,
+     "fact": 91.5,
+     "answer": 99.8,
+     "words": 140.6,
+     "released": "2026-08-26",
+     "old": false
+    },
+    {
      "model": "deepseek-ai/DeepSeek-V4-Pro",
      "hall": 8.6,
      "fact": 91.4,
@@ -19675,6 +19693,15 @@
      "answer": 98.9,
      "words": 124.8,
      "released": null,
+     "old": false
+    },
+    {
+     "model": "zai-org/GLM-5.2",
+     "hall": 9.7,
+     "fact": 90.3,
+     "answer": 99.7,
+     "words": 92.6,
+     "released": "2026-06-16",
      "old": false
     },
     {
@@ -19822,12 +19849,30 @@
      "old": false
     },
     {
+     "model": "MiniMaxAI/minimax-m3.1-flash",
+     "hall": 11.0,
+     "fact": 89.0,
+     "answer": 100.0,
+     "words": 167.6,
+     "released": "2026-10-19",
+     "old": false
+    },
+    {
      "model": "qwen/qwen3.5-122b-a10b",
      "hall": 11.2,
      "fact": 88.8,
      "answer": 99.8,
      "words": 86.4,
      "released": "2026-02-25",
+     "old": false
+    },
+    {
+     "model": "MiniMaxAI/minimax-m3",
+     "hall": 11.2,
+     "fact": 88.8,
+     "answer": 100.0,
+     "words": 171.0,
+     "released": "2026-05-31",
      "old": false
     },
     {
@@ -19980,6 +20025,15 @@
      "fact": 86.4,
      "answer": 99.4,
      "words": 101.9,
+     "released": null,
+     "old": false
+    },
+    {
+     "model": "moonshotai/Kimi-K2-Instruct",
+     "hall": 13.9,
+     "fact": 86.1,
+     "answer": 97.0,
+     "words": 114.3,
      "released": null,
      "old": false
     },
@@ -20155,7 +20209,7 @@
      "old": false
     }
    ],
-   "latest": "2026-10-13",
+   "latest": "2026-10-19",
    "old_count": 1,
    "frontier_models": [
     "openai/gpt-6-astra"

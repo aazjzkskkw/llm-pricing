@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-11-24 12:09 UTC",
+ "updated_at": "2026-11-25 10:58 UTC",
  "credit": "https://ytzzjx.github.io/",
- "count": 92,
+ "count": 95,
  "stations": [
   {
    "name": "TheFirstSnow",
@@ -970,6 +970,34 @@
    "type": "paid"
   },
   {
+   "name": "Yezi API",
+   "url": "https://ai.yezi.help:2053/register?lottery_invite=b298cb1d22459ccfb2bbaddd218cb115f32605e9592f5b5275c5fa50f7da1207",
+   "kind": "公益站 / GitHub 注册 / 注册送 3 / 签到 3-6",
+   "summary": "公益站，GitHub 注册，注册送 3，签到 3-6（均为用户提供）。不准破甲（用户提供）。公开接口 404，货币单位、模型清单与倍率未核实。",
+   "signup": "3（用户提供）",
+   "checkin": "3-6（用户提供）",
+   "models": "待确认（公开接口 404，模型清单未获取）",
+   "entry": "GitHub 注册（走邀请链接，用户提供）。",
+   "caveat": "注册赠送、签到金额与 GitHub 注册均为用户提供，以站内实际显示为准。不准破甲（用户提供）。公开接口 404，货币单位、模型清单与分组倍率未核实，待确认。",
+   "updated": "2026-11-25",
+   "status": "watch",
+   "type": "charity"
+  },
+  {
+   "name": "南源API",
+   "url": "https://api.nanyuanapi.com/sign-up",
+   "kind": "公益站 / 注册送 40 / 签到 10-30 / ds4.1 0.2 一次",
+   "summary": "公益站，注册送 40，每日签到 10-30，ds4.1 按次 0.2（均为用户提供）。注册比较麻烦（用户提供）。公开接口返回 403，注册方式、模型清单与倍率未核实。",
+   "signup": "40（用户提供）",
+   "checkin": "10-30（用户提供）",
+   "models": "ds4.1（deepseek-v4.1）按次 0.2（用户提供）；完整模型清单待确认（接口 403）",
+   "entry": "邀请链接注册，需以站内实际流程为准（用户提供注册比较麻烦，具体门槛待确认）。",
+   "caveat": "注册赠送、签到金额与 ds4.1 价格均为用户提供，以站内实际显示为准。注册比较麻烦（用户提供），具体流程与门槛待确认。公开接口返回 403，模型清单、分组倍率与货币单位未核实，待确认。",
+   "updated": "2026-11-24",
+   "status": "watch",
+   "type": "charity"
+  },
+  {
    "name": "MyAPI公益",
    "url": "http://free.myaiapi.site:8080/register",
    "kind": "公益站 / 注册送 100 / 进群绑定 / 10 倍不降智",
@@ -1069,7 +1097,7 @@
   },
   {
    "name": "Krisphyn API",
-   "url": "https://free.krisphyn.cc/sign-up",
+   "url": "https://api.krisphyn.cc/sign-up",
    "kind": "公益站 / 注册送 1 / 签到 0.6",
    "summary": "公益站，注册送 1、签到 0.6（用户提供）。106 个模型，22 个分组，免费组 0.01 倍含 18 个模型（step-5-preview、kimi-k3、gemini-3.8-flash 等）；公告称不对中国大陆用户开放，注册后需做非中国大陆认证。",
    "signup": "1（用户提供）",
@@ -1150,6 +1178,20 @@
    "updated": "2026-08-14",
    "status": "watch",
    "type": "paid"
+  },
+  {
+   "name": "渡舟AI",
+   "url": "https://duzhouai.ccwu.cc/register",
+   "kind": "公益站 / 鸡蛋 / 注册送 5 / 进群送 30 / 邀请送 10",
+   "summary": "公益站，超级大鸡蛋（用户提供）。注册送 5，进群送 30（站长说明早起来发），邀请送 10，GPT 倍率 0.05，拉 5 人有签到，开业充一送一（均为用户提供）。GitHub 注册。",
+   "signup": "注册送 5，进群送 30（站长说明早起来发），邀请送 10（用户提供）",
+   "checkin": "拉 5 人后有签到（用户提供）",
+   "models": "GPT 倍率 0.05（用户提供）；模型广场与价格接口未公开，模型清单待确认",
+   "entry": "仅 GitHub 注册（走邀请链接）；进群联系站长领 30。",
+   "caveat": "超级大鸡蛋（用户提供）：只薅免费额度，付费体验没验证过，充值请谨慎。进群送的 30 站长说明早起来发（用户提供，尚未到账），以实际发放为准；签到需拉 5 人解锁（用户提供）。开业充一送一为活动口径，可能随时调整。模型广场与价格接口未公开，GPT 0.05 倍为用户提供，以站内实际显示为准。",
+   "updated": "2026-11-24",
+   "status": "avoid",
+   "type": "charity"
   },
   {
    "name": "芋头饭 API",
