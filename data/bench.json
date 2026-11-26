@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-25 10:58 UTC",
- "cutoff": "2024-11-25",
+ "updated_at": "2026-11-26 10:35 UTC",
+ "cutoff": "2024-11-26",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -180,12 +180,13 @@
      "recent_frontier": true
     },
     {
-     "model": "gemini-4-neon",
+     "model": "Gemini 4 Neon",
      "org": "Google DeepMind",
      "released": "2026-11-18",
-     "n": 4,
+     "n": 5,
      "FMath": 91.2,
      "AIME": 100.0,
+     "ARC-2": 93.8,
      "GPQA": 96.3,
      "SimpleQA": 75.2,
      "old": false,
@@ -217,12 +218,13 @@
      "recent_frontier": false
     },
     {
-     "model": "gemini-4-hydrogen",
+     "model": "Gemini 4 Hydrogen",
      "org": "Google DeepMind",
      "released": "2026-11-12",
-     "n": 4,
+     "n": 5,
      "FMath": 88.1,
      "AIME": 100.0,
+     "ARC-2": 92.5,
      "GPQA": 96.8,
      "SimpleQA": 70.9,
      "old": false,
@@ -8471,6 +8473,16 @@
      "old": false
     },
     {
+     "model": "Gemini 4 Neon",
+     "score": 93.8,
+     "org": "Google DeepMind",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-18",
+     "old": false
+    },
+    {
      "model": "Claude Opus 5.5",
      "score": 93.3,
      "org": "Anthropic",
@@ -8488,6 +8500,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-07-09",
+     "old": false
+    },
+    {
+     "model": "Gemini 4 Hydrogen",
+     "score": 92.5,
+     "org": "Google DeepMind",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-12",
      "old": false
     },
     {
@@ -8601,16 +8623,6 @@
      "old": false
     },
     {
-     "model": "GPT-5.6 Terra",
-     "score": 83.9,
-     "org": "OpenAI",
-     "agent": null,
-     "pass4": null,
-     "cost": null,
-     "released": "2026-07-09",
-     "old": false
-    },
-    {
      "model": "Claude Sonnet 5.5",
      "score": 83.9,
      "org": "Anthropic",
@@ -8628,6 +8640,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-03-05",
+     "old": false
+    },
+    {
+     "model": "GPT-5.6 Terra",
+     "score": 82.5,
+     "org": "OpenAI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-07-09",
      "old": false
     },
     {
@@ -9831,7 +9853,7 @@
      "old": false
     }
    ],
-   "latest": "2026-11-17",
+   "latest": "2026-11-18",
    "old_count": 4,
    "frontier_models": [
     "Claude Fable 5",
@@ -9978,6 +10000,26 @@
      "pass4": null,
      "cost": null,
      "released": "2026-11-17",
+     "old": false
+    },
+    {
+     "model": "Gemini 4 Hydrogen",
+     "score": 98.5,
+     "org": "Google DeepMind",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-12",
+     "old": false
+    },
+    {
+     "model": "Gemini 4 Neon",
+     "score": 98.5,
+     "org": "Google DeepMind",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-18",
      "old": false
     },
     {
@@ -11391,7 +11433,7 @@
      "old": false
     }
    ],
-   "latest": "2026-11-17",
+   "latest": "2026-11-18",
    "old_count": 3,
    "frontier_models": [
     "Claude Fable 5",

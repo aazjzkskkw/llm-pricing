@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-11-25 10:58 UTC",
+ "updated_at": "2026-11-26 10:35 UTC",
  "credit": "https://ytzzjx.github.io/",
- "count": 95,
+ "count": 94,
  "stations": [
   {
    "name": "TheFirstSnow",
@@ -128,20 +128,6 @@
    "updated": "2026-11-03",
    "status": "open",
    "type": "paid"
-  },
-  {
-   "name": "ZOO API",
-   "url": "https://zooapi.gfkfqtcx.com/sign-up",
-   "kind": "公益站 / 注册送 0.5 / 签到 0.1-1",
-   "summary": "公益站，注册送 0.5，签到 0.1-1（用户提供）。全站 1 元 = 1 🐱 无隐藏倍率；45 个模型，按次计费为主，太子（argon）0.04-0.08/次、3.8 flash 0.01-0.02/次。",
-   "signup": "0.5（用户提供）",
-   "checkin": "0.1-1（用户提供）",
-   "models": "45 个模型，按次计费：太子 gemini-4-argon 0.04-0.08/次、gemini-3.8-flash 0.01-0.02/次、claude-opus 4-6~5-5 0.06/次、claude-sonnet 4-6~5-5 0.035/次、deepseek-v4-pro 0.04/次、deepseek-v4.1-flash 0.025/次、gemini-3.1-pro 0.04/次",
-   "entry": "邮箱注册，需邮箱验证（走邀请链接）。",
-   "caveat": "注册赠送与签到金额为用户提供，以站内实际显示为准。太子 0.04/次与 3.8 0.01/次的活动价需邀请 3 位用户完成注册解锁 promo 渠道（截止 11 月 4 日），未达成按原价计费；开站充 5 送 5 活动已于 11 月 1 日截止。额度按自定义货币 🐱 显示。",
-   "updated": "2026-11-02",
-   "status": "open",
-   "type": "charity"
   },
   {
    "name": "大白饭",
