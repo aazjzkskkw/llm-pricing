@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-26 10:35 UTC",
- "cutoff": "2024-11-26",
+ "updated_at": "2026-11-27 10:38 UTC",
+ "cutoff": "2024-11-27",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -178,6 +178,17 @@
      "SimpleQA": 47.3,
      "old": false,
      "recent_frontier": true
+    },
+    {
+     "model": "inkling-2-mini",
+     "org": "Thinking Machines",
+     "released": "2026-11-20",
+     "n": 3,
+     "AIME": 92.5,
+     "GPQA": 86.8,
+     "SimpleQA": 9.0,
+     "old": false,
+     "recent_frontier": false
     },
     {
      "model": "Gemini 4 Neon",
@@ -480,7 +491,7 @@
    "recent_frontier_count": 6,
    "featured": true,
    "old_count": 0,
-   "latest": "2026-11-18"
+   "latest": "2026-11-20"
   },
   {
    "id": "metr_time_horizons_external",
@@ -6403,6 +6414,16 @@
      "old": false
     },
     {
+     "model": "inkling-2-mini",
+     "score": 92.5,
+     "org": "Thinking Machines",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-20",
+     "old": false
+    },
+    {
      "model": "grok-4.20-0309-reasoning",
      "score": 92.2,
      "org": "xAI",
@@ -8383,7 +8404,7 @@
      "old": true
     }
    ],
-   "latest": "2026-11-18",
+   "latest": "2026-11-20",
    "old_count": 45,
    "frontier_models": [
     "gpt-6-astra",
@@ -13563,6 +13584,16 @@
      "old": false
     },
     {
+     "model": "inkling-2-mini",
+     "score": 86.8,
+     "org": "Thinking Machines",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-20",
+     "old": false
+    },
+    {
      "model": "qwen3.5-397b-a17b_none",
      "score": 86.4,
      "org": "Alibaba",
@@ -15613,7 +15644,7 @@
      "old": false
     }
    ],
-   "latest": "2026-11-18",
+   "latest": "2026-11-20",
    "old_count": 63,
    "frontier_models": [
     "gpt-6-astra",
@@ -17221,6 +17252,16 @@
      "old": false
     },
     {
+     "model": "inkling-2-mini",
+     "score": 9.0,
+     "org": "Thinking Machines",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-20",
+     "old": false
+    },
+    {
      "model": "gpt-4o-mini-2024-07-18",
      "score": 8.3,
      "org": "OpenAI",
@@ -17241,7 +17282,7 @@
      "old": false
     }
    ],
-   "latest": "2026-11-18",
+   "latest": "2026-11-20",
    "old_count": 3,
    "frontier_models": [
     "gpt-6-astra",
