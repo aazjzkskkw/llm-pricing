@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-27 10:38 UTC",
- "cutoff": "2024-11-27",
+ "updated_at": "2026-11-28 09:55 UTC",
+ "cutoff": "2024-11-28",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -180,11 +180,12 @@
      "recent_frontier": true
     },
     {
-     "model": "inkling-2-mini",
+     "model": "Inkling 2 Mini",
      "org": "Thinking Machines",
      "released": "2026-11-20",
-     "n": 3,
+     "n": 4,
      "AIME": 92.5,
+     "ARC-2": 49.3,
      "GPQA": 86.8,
      "SimpleQA": 9.0,
      "old": false,
@@ -8964,6 +8965,16 @@
      "old": false
     },
     {
+     "model": "Inkling 2 Mini",
+     "score": 49.3,
+     "org": "Thinking Machines",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-20",
+     "old": false
+    },
+    {
      "model": "Gemini 3 Deep Think (Preview) ²",
      "score": 45.1,
      "org": "Google DeepMind",
@@ -9874,7 +9885,7 @@
      "old": false
     }
    ],
-   "latest": "2026-11-18",
+   "latest": "2026-11-20",
    "old_count": 4,
    "frontier_models": [
     "Claude Fable 5",
@@ -10501,6 +10512,16 @@
      "pass4": null,
      "cost": null,
      "released": "2025-12-17",
+     "old": false
+    },
+    {
+     "model": "Inkling 2 Mini",
+     "score": 84.5,
+     "org": "Thinking Machines",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-20",
      "old": false
     },
     {
@@ -11454,7 +11475,7 @@
      "old": false
     }
    ],
-   "latest": "2026-11-18",
+   "latest": "2026-11-20",
    "old_count": 3,
    "frontier_models": [
     "Claude Fable 5",
