@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-11-29 09:58 UTC",
+ "updated_at": "2026-11-30 11:15 UTC",
  "credit": "https://ytzzjx.github.io/",
- "count": 95,
+ "count": 96,
  "stations": [
   {
    "name": "TheFirstSnow",
@@ -1164,6 +1164,20 @@
    "updated": "2026-08-14",
    "status": "watch",
    "type": "paid"
+  },
+  {
+   "name": "雍和AI",
+   "url": "https://a.12300.top/register",
+   "kind": "公益站 / 鸡蛋 / 注册送 100 / 0.3 倍低价组",
+   "summary": "公益站，鸡蛋分组，注册送 100（用户提供）。ds 0.3 破甲、0.3 倍 Kimi、0.3 倍 GLM 模型（均为用户提供）。邮箱注册，需邮箱验证；接入地址 https://a.12300.top/v1，模型广场已开启。",
+   "signup": "100（用户提供）",
+   "checkin": "待确认",
+   "models": "ds 0.3 破甲、0.3 倍 Kimi、0.3 倍 GLM 模型（均为用户提供）；完整清单与倍率待确认",
+   "entry": "邮箱注册，需邮箱验证（走邀请链接）。",
+   "caveat": "鸡蛋分组（用户点名）：只薅注册送的免费额度，付费体验没验证过，充值请谨慎。注册赠送与分组倍率均为用户提供，以站内实际显示为准。公开接口 404，完整模型清单与货币单位未核实，待确认。",
+   "updated": "2026-11-30",
+   "status": "avoid",
+   "type": "charity"
   },
   {
    "name": "甜橙派",
