@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-30 11:15 UTC",
- "cutoff": "2024-11-30",
+ "updated_at": "2026-12-01 18:51 UTC",
+ "cutoff": "2024-12-01",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -155,31 +155,6 @@
      "recent_frontier": true
     },
     {
-     "model": "Claude Fable 5.1",
-     "org": "Anthropic",
-     "released": "2026-09-01",
-     "n": 5,
-     "WebDev": 1758.0,
-     "FMath": 90.2,
-     "AIME": 100.0,
-     "ARC-2": 90.0,
-     "SimpleQA": 70.8,
-     "old": false,
-     "recent_frontier": true
-    },
-    {
-     "model": "qwen3.8-max-0902",
-     "org": "Alibaba",
-     "released": "2026-09-01",
-     "n": 4,
-     "FMath": 65.6,
-     "AIME": 100.0,
-     "GPQA": 92.3,
-     "SimpleQA": 47.3,
-     "old": false,
-     "recent_frontier": true
-    },
-    {
      "model": "Inkling 2 Mini",
      "org": "Thinking Machines",
      "released": "2026-11-20",
@@ -201,6 +176,19 @@
      "ARC-2": 93.8,
      "GPQA": 96.3,
      "SimpleQA": 75.2,
+     "old": false,
+     "recent_frontier": false
+    },
+    {
+     "model": "GPT-6.2 Sol",
+     "org": "OpenAI",
+     "released": "2026-11-17",
+     "n": 5,
+     "FMath": 92.6,
+     "AIME": 100.0,
+     "ARC-2": 85.8,
+     "GPQA": 96.2,
+     "SimpleQA": 70.8,
      "old": false,
      "recent_frontier": false
     },
@@ -252,6 +240,16 @@
      "ARC-2": 94.2,
      "GPQA": 96.5,
      "SimpleQA": 77.7,
+     "old": false,
+     "recent_frontier": false
+    },
+    {
+     "model": "muse-ember-1.0",
+     "org": "Meta AI",
+     "released": "2026-11-09",
+     "n": 2,
+     "FMath": 72.6,
+     "AIME": 98.9,
      "old": false,
      "recent_frontier": false
     },
@@ -473,23 +471,19 @@
     }
    ],
    "frontier_models": [
-    "Claude Fable 5.1",
     "Claude Fable 5.2",
     "Claude Opus 5.5",
     "GPT-6 Astra",
-    "Gemini 3.8 Flash",
-    "qwen3.8-max-0902"
+    "Gemini 3.8 Flash"
    ],
-   "frontier_count": 6,
+   "frontier_count": 4,
    "recent_frontier_models": [
     "Claude Fable 5.2",
     "Claude Opus 5.5",
     "GPT-6 Astra",
-    "Gemini 3.8 Flash",
-    "Claude Fable 5.1",
-    "qwen3.8-max-0902"
+    "Gemini 3.8 Flash"
    ],
-   "recent_frontier_count": 6,
+   "recent_frontier_count": 4,
    "featured": true,
    "old_count": 0,
    "latest": "2026-11-20"
@@ -4665,6 +4659,16 @@
      "old": false
     },
     {
+     "model": "gpt-6.2-sol",
+     "score": 92.6,
+     "org": "OpenAI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-17",
+     "old": false
+    },
+    {
      "model": "gpt-6.2-astra",
      "score": 92.6,
      "org": "OpenAI",
@@ -4942,6 +4946,16 @@
      "pass4": null,
      "cost": null,
      "released": "2025-12-11",
+     "old": false
+    },
+    {
+     "model": "muse-ember-1.0",
+     "score": 72.6,
+     "org": "Meta AI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-09",
      "old": false
     },
     {
@@ -5754,6 +5768,16 @@
     }
    ],
    "rows": [
+    {
+     "model": "gpt-6.2-sol",
+     "score": 100.0,
+     "org": "OpenAI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-17",
+     "old": false
+    },
     {
      "model": "qwen4-max",
      "score": 100.0,
@@ -12825,6 +12849,16 @@
      "old": false
     },
     {
+     "model": "gpt-6.2-sol",
+     "score": 96.2,
+     "org": "OpenAI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-17",
+     "old": false
+    },
+    {
      "model": "claude-fable-5-2-fallback",
      "score": 96.0,
      "org": "Anthropic",
@@ -16393,6 +16427,16 @@
      "old": false
     },
     {
+     "model": "gpt-6.2-sol",
+     "score": 70.8,
+     "org": "OpenAI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-17",
+     "old": false
+    },
+    {
      "model": "claude-fable-5-1",
      "score": 70.8,
      "org": "Anthropic",
@@ -19571,7 +19615,7 @@
      "fact": 93.0,
      "answer": 99.1,
      "words": 106.4,
-     "released": "2025-06-17",
+     "released": null,
      "old": false
     },
     {
@@ -19625,7 +19669,7 @@
      "fact": 92.2,
      "answer": 99.0,
      "words": 101.5,
-     "released": "2025-06-17",
+     "released": null,
      "old": false
     },
     {
@@ -19773,6 +19817,15 @@
      "old": false
     },
     {
+     "model": "mistralai/mistral-small-2603",
+     "hall": 9.5,
+     "fact": 90.5,
+     "answer": 85.8,
+     "words": 81.7,
+     "released": "2026-03-16",
+     "old": false
+    },
+    {
      "model": "nvidia/Nemotron-3-Nano-30B-A3B",
      "hall": 9.6,
      "fact": 90.4,
@@ -19824,6 +19877,15 @@
      "answer": 99.7,
      "words": 192.1,
      "released": "2026-09-22",
+     "old": false
+    },
+    {
+     "model": "qwen/qwen3.6-27b",
+     "hall": 9.9,
+     "fact": 90.1,
+     "answer": 99.8,
+     "words": 108.4,
+     "released": "2026-04-27",
      "old": false
     },
     {
@@ -20115,6 +20177,15 @@
      "old": false
     },
     {
+     "model": "qwen/qwen3.8-flash",
+     "hall": 13.3,
+     "fact": 86.7,
+     "answer": 99.9,
+     "words": 178.3,
+     "released": "2026-08-26",
+     "old": false
+    },
+    {
      "model": "google/gemini-3-flash-preview",
      "hall": 13.5,
      "fact": 86.5,
@@ -20316,13 +20387,15 @@
    "latest": "2026-10-19",
    "old_count": 1,
    "frontier_models": [
-    "openai/gpt-6-astra"
+    "openai/gpt-6-astra",
+    "qwen/qwen3.8-flash"
    ],
-   "frontier_count": 1,
+   "frontier_count": 2,
    "recent_frontier_models": [
-    "openai/gpt-6-astra"
+    "openai/gpt-6-astra",
+    "qwen/qwen3.8-flash"
    ],
-   "recent_frontier_count": 1,
+   "recent_frontier_count": 2,
    "featured": true
   }
  ]
