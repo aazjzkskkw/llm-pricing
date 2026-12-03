@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-01 18:51 UTC",
- "cutoff": "2024-12-01",
+ "updated_at": "2026-12-03 00:03 UTC",
+ "cutoff": "2024-12-03",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -123,42 +123,11 @@
      "recent_frontier": true
     },
     {
-     "model": "GPT-6 Astra",
-     "org": "OpenAI",
-     "released": "2026-09-03",
-     "n": 8,
-     "DeepSWE": 74.1,
-     "WebDev": 1800.3,
-     "FMath": 93.7,
-     "AIME": 100.0,
-     "ARC-2": 95.0,
-     "GPQA": 95.8,
-     "HLE": 54.8,
-     "SimpleQA": 75.6,
-     "old": false,
-     "recent_frontier": true
-    },
-    {
-     "model": "Gemini 3.8 Flash",
-     "org": "Google DeepMind",
-     "released": "2026-09-02",
-     "n": 8,
-     "DeepSWE": 73.8,
-     "WebDev": 1567.9,
-     "FMath": 68.4,
-     "AIME": 98.9,
-     "ARC-2": 89.2,
-     "GPQA": 95.4,
-     "HLE": 44.5,
-     "SimpleQA": 69.7,
-     "old": false,
-     "recent_frontier": true
-    },
-    {
      "model": "Inkling 2 Mini",
      "org": "Thinking Machines",
      "released": "2026-11-20",
-     "n": 4,
+     "n": 5,
+     "FMath": 41.1,
      "AIME": 92.5,
      "ARC-2": 49.3,
      "GPQA": 86.8,
@@ -457,33 +426,18 @@
      "SimpleQA": 42.9,
      "old": false,
      "recent_frontier": false
-    },
-    {
-     "model": "muse-spark-1.3",
-     "org": "Meta AI",
-     "released": "2026-09-02",
-     "n": 3,
-     "WebDev": 1651.9,
-     "FMath": 74.4,
-     "AIME": 99.2,
-     "old": false,
-     "recent_frontier": false
     }
    ],
    "frontier_models": [
     "Claude Fable 5.2",
-    "Claude Opus 5.5",
-    "GPT-6 Astra",
-    "Gemini 3.8 Flash"
+    "Claude Opus 5.5"
    ],
-   "frontier_count": 4,
+   "frontier_count": 2,
    "recent_frontier_models": [
     "Claude Fable 5.2",
-    "Claude Opus 5.5",
-    "GPT-6 Astra",
-    "Gemini 3.8 Flash"
+    "Claude Opus 5.5"
    ],
-   "recent_frontier_count": 4,
+   "recent_frontier_count": 2,
    "featured": true,
    "old_count": 0,
    "latest": "2026-11-20"
@@ -3142,7 +3096,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-02",
-     "old": false
+     "old": true
     },
     {
      "model": "c4ai-command-a-03-2025",
@@ -3206,7 +3160,7 @@
     }
    ],
    "latest": "2025-12-01",
-   "old_count": 9,
+   "old_count": 10,
    "frontier_models": [],
    "frontier_count": 0,
    "recent_frontier_models": [],
@@ -5329,6 +5283,16 @@
      "old": false
     },
     {
+     "model": "inkling-2-mini",
+     "score": 41.1,
+     "org": "Thinking Machines",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-20",
+     "old": false
+    },
+    {
      "model": "gpt-5.6-luna_none",
      "score": 39.6,
      "org": "OpenAI",
@@ -5729,7 +5693,7 @@
      "old": true
     }
    ],
-   "latest": "2026-11-18",
+   "latest": "2026-11-20",
    "old_count": 4,
    "frontier_models": [
     "gpt-6-astra",
@@ -6716,6 +6680,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-02-17",
+     "old": false
+    },
+    {
+     "model": "seed-1.8",
+     "score": 84.7,
+     "org": "ByteDance",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2025-12-18",
      "old": false
     },
     {
@@ -13989,6 +13963,16 @@
      "old": false
     },
     {
+     "model": "seed-1.8",
+     "score": 81.1,
+     "org": "ByteDance",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2025-12-18",
+     "old": false
+    },
+    {
      "model": "qwen3.7-flash_none",
      "score": 80.8,
      "org": "Alibaba",
@@ -17174,6 +17158,16 @@
      "pass4": null,
      "cost": null,
      "released": "2025-08-07",
+     "old": false
+    },
+    {
+     "model": "seed-1.8",
+     "score": 20.8,
+     "org": "ByteDance",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2025-12-18",
      "old": false
     },
     {

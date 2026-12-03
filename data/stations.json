@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-01 18:51 UTC",
+ "updated_at": "2026-12-03 00:03 UTC",
  "credit": "https://ytzzjx.github.io/",
- "count": 96,
+ "count": 97,
  "stations": [
   {
    "name": "TheFirstSnow",
@@ -940,6 +940,20 @@
    "updated": "2026-08-14",
    "status": "open",
    "type": "paid"
+  },
+  {
+   "name": "OmniAi",
+   "url": "https://sub.omniai.cc/",
+   "kind": "公益站 / 注册送 1888 额度 / 1x GPT",
+   "summary": "公益站，注册送 1888 额度（用户提供）。1x 的 GPT 为 gpt-6.2-astra 与 gpt-6.2-sol，智力正常，除了慢没有区别（均为用户提供）。邮箱注册，无需邮箱验证；支付入口关闭。",
+   "signup": "1888 额度（用户提供）",
+   "checkin": "待确认",
+   "models": "1x GPT：gpt-6.2-astra 与 gpt-6.2-sol，智力正常，除了慢没有区别（均为用户提供）；模型广场未公开",
+   "entry": "邮箱注册，无需邮箱验证；邀请码从 TG 机器人获取。",
+   "caveat": "注册赠送、倍率与模型体验均为用户提供，以站内实际显示为准。模型调用较慢（用户提供）。模型广场未公开，签到信息待确认。",
+   "updated": "2026-12-02",
+   "status": "watch",
+   "type": "charity"
   },
   {
    "name": "风辞云",
