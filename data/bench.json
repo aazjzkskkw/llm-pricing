@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-03 00:03 UTC",
- "cutoff": "2024-12-03",
+ "updated_at": "2026-12-04 02:56 UTC",
+ "cutoff": "2024-12-04",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -121,6 +121,18 @@
      "SimpleQA": 72.2,
      "old": false,
      "recent_frontier": true
+    },
+    {
+     "model": "Ergo",
+     "org": "Amazon",
+     "released": "2026-12-01",
+     "n": 4,
+     "FMath": 69.8,
+     "AIME": 97.2,
+     "GPQA": 91.5,
+     "SimpleQA": 39.3,
+     "old": false,
+     "recent_frontier": false
     },
     {
      "model": "Inkling 2 Mini",
@@ -440,7 +452,7 @@
    "recent_frontier_count": 2,
    "featured": true,
    "old_count": 0,
-   "latest": "2026-11-20"
+   "latest": "2026-12-01"
   },
   {
    "id": "metr_time_horizons_external",
@@ -4953,6 +4965,16 @@
      "old": false
     },
     {
+     "model": "Ergo",
+     "score": 69.8,
+     "org": "Amazon",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-01",
+     "old": false
+    },
+    {
      "model": "Muse-Spark-Open-816B-A42B",
      "score": 69.8,
      "org": "Meta AI",
@@ -5693,7 +5715,7 @@
      "old": true
     }
    ],
-   "latest": "2026-11-20",
+   "latest": "2026-12-01",
    "old_count": 4,
    "frontier_models": [
     "gpt-6-astra",
@@ -6173,6 +6195,16 @@
      "old": false
     },
     {
+     "model": "Ergo",
+     "score": 97.2,
+     "org": "Amazon",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-01",
+     "old": false
+    },
+    {
      "model": "gemini-3.7-flash",
      "score": 97.2,
      "org": "Google DeepMind",
@@ -6570,6 +6602,16 @@
      "pass4": null,
      "cost": null,
      "released": "2025-11-13",
+     "old": false
+    },
+    {
+     "model": "qwen3.8-27b",
+     "score": 88.3,
+     "org": "Alibaba",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-08-14",
      "old": false
     },
     {
@@ -8403,20 +8445,22 @@
      "old": true
     }
    ],
-   "latest": "2026-11-20",
+   "latest": "2026-12-01",
    "old_count": 45,
    "frontier_models": [
     "gpt-6-astra",
+    "qwen3.8-27b",
     "qwen3.8-max",
     "qwen3.8-max-0902"
    ],
-   "frontier_count": 3,
+   "frontier_count": 4,
    "recent_frontier_models": [
     "qwen3.8-max-0902",
     "gpt-6-astra",
-    "qwen3.8-max"
+    "qwen3.8-max",
+    "qwen3.8-27b"
    ],
-   "recent_frontier_count": 3,
+   "recent_frontier_count": 4,
    "featured": true
   },
   {
@@ -13183,6 +13227,16 @@
      "old": false
     },
     {
+     "model": "Ergo",
+     "score": 91.5,
+     "org": "Amazon",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-01",
+     "old": false
+    },
+    {
      "model": "gpt-5.2-2025-12-11",
      "score": 91.4,
      "org": "OpenAI",
@@ -13420,6 +13474,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-02-17",
+     "old": false
+    },
+    {
+     "model": "qwen3.8-27b",
+     "score": 89.2,
+     "org": "Alibaba",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-08-14",
      "old": false
     },
     {
@@ -15683,20 +15747,22 @@
      "old": false
     }
    ],
-   "latest": "2026-11-20",
+   "latest": "2026-12-01",
    "old_count": 63,
    "frontier_models": [
     "gpt-6-astra",
+    "qwen3.8-27b",
     "qwen3.8-max",
     "qwen3.8-max-0902"
    ],
-   "frontier_count": 3,
+   "frontier_count": 4,
    "recent_frontier_models": [
     "gpt-6-astra",
     "qwen3.8-max",
-    "qwen3.8-max-0902"
+    "qwen3.8-max-0902",
+    "qwen3.8-27b"
    ],
-   "recent_frontier_count": 3,
+   "recent_frontier_count": 4,
    "featured": true
   },
   {
@@ -16240,7 +16306,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-03",
-     "old": false
+     "old": true
     },
     {
      "model": "Claude 3.5 Sonnet (October 2024)",
@@ -16260,7 +16326,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-03",
-     "old": false
+     "old": true
     },
     {
      "model": "GPT-4o (November 2024)",
@@ -16274,7 +16340,7 @@
     }
    ],
    "latest": "2026-10-07",
-   "old_count": 3,
+   "old_count": 5,
    "frontier_models": [
     "GPT 6 Astra",
     "Gemini 3.8 Flash"
@@ -16931,6 +16997,16 @@
      "old": false
     },
     {
+     "model": "Ergo",
+     "score": 39.3,
+     "org": "Amazon",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-01",
+     "old": false
+    },
+    {
      "model": "gpt-5.2-2025-12-11",
      "score": 37.1,
      "org": "OpenAI",
@@ -17311,6 +17387,16 @@
      "old": false
     },
     {
+     "model": "qwen3.8-27b",
+     "score": 9.7,
+     "org": "Alibaba",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-08-14",
+     "old": false
+    },
+    {
      "model": "inkling-2-mini",
      "score": 9.0,
      "org": "Thinking Machines",
@@ -17341,20 +17427,22 @@
      "old": false
     }
    ],
-   "latest": "2026-11-20",
+   "latest": "2026-12-01",
    "old_count": 3,
    "frontier_models": [
     "gpt-6-astra",
+    "qwen3.8-27b",
     "qwen3.8-max",
     "qwen3.8-max-0902"
    ],
-   "frontier_count": 3,
+   "frontier_count": 4,
    "recent_frontier_models": [
     "gpt-6-astra",
     "qwen3.8-max-0902",
-    "qwen3.8-max"
+    "qwen3.8-max",
+    "qwen3.8-27b"
    ],
-   "recent_frontier_count": 3,
+   "recent_frontier_count": 4,
    "featured": true
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03 00:03 UTC",
+ "updated_at": "2026-12-04 02:56 UTC",
  "credit": "https://ytzzjx.github.io/",
  "count": 97,
  "stations": [
@@ -63,12 +63,12 @@
    "name": "FreeGG",
    "url": "https://freegg.app/sign-up",
    "kind": "公益站 / GitHub 注册 / 只有 gpt-6.1-sol / 注册送 50",
-   "summary": "公益站，GitHub 注册（推测一年以上），只有 gpt-6.1-sol，注册送 50，每天签到 20（均为用户提供）。额度按美元显示。",
+   "summary": "公益站，GitHub 注册（近 30 天账号即可），只有 gpt-6.1-sol，注册送 50，每天签到 20（均为用户提供）。额度按美元显示。",
    "signup": "50（用户提供）",
    "checkin": "每天 20（用户提供）",
    "models": "只有 gpt-6.1-sol：动态计费，输入 $1/1M、输出 $1/1M（用户提供）",
-   "entry": "GitHub 登录注册（走邀请链接）；邮箱与密码注册均关闭，有 Turnstile 验证。",
-   "caveat": "注册赠送、签到金额、可用模型与 GitHub 账号年限要求均为用户提供，以站内实际显示为准。模型广场与价格接口需登录，未公开。",
+   "entry": "GitHub 登录注册（近 30 天账号即可，走邀请链接）；邮箱与密码注册均关闭，有 Turnstile 验证。",
+   "caveat": "注册赠送、签到金额、可用模型与 GitHub 账号注册条件均为用户提供，以站内实际显示为准。模型广场与价格接口需登录，未公开。",
    "updated": "2026-11-12",
    "status": "open",
    "type": "charity"
