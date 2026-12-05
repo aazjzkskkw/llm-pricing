@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-04 02:56 UTC",
- "cutoff": "2024-12-04",
+ "updated_at": "2026-12-05 10:21 UTC",
+ "cutoff": "2024-12-05",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -131,6 +131,18 @@
      "AIME": 97.2,
      "GPQA": 91.5,
      "SimpleQA": 39.3,
+     "old": false,
+     "recent_frontier": false
+    },
+    {
+     "model": "glm-5.4",
+     "org": "Z.ai (Zhipu AI)",
+     "released": "2026-11-23",
+     "n": 4,
+     "FMath": 67.4,
+     "AIME": 97.2,
+     "GPQA": 90.5,
+     "SimpleQA": 37.0,
      "old": false,
      "recent_frontier": false
     },
@@ -5005,6 +5017,16 @@
      "old": false
     },
     {
+     "model": "glm-5.4",
+     "score": 67.4,
+     "org": "Z.ai (Zhipu AI)",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-23",
+     "old": false
+    },
+    {
      "model": "deepseek-v4.1-flash",
      "score": 67.4,
      "org": "DeepSeek",
@@ -6192,6 +6214,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-07-08",
+     "old": false
+    },
+    {
+     "model": "glm-5.4",
+     "score": 97.2,
+     "org": "Z.ai (Zhipu AI)",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-23",
      "old": false
     },
     {
@@ -13337,6 +13369,16 @@
      "old": false
     },
     {
+     "model": "glm-5.4",
+     "score": 90.5,
+     "org": "Z.ai (Zhipu AI)",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-23",
+     "old": false
+    },
+    {
      "model": "gpt-6-luna",
      "score": 90.5,
      "org": "OpenAI",
@@ -17014,6 +17056,16 @@
      "pass4": null,
      "cost": null,
      "released": "2025-12-11",
+     "old": false
+    },
+    {
+     "model": "glm-5.4",
+     "score": 37.0,
+     "org": "Z.ai (Zhipu AI)",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-23",
      "old": false
     },
     {

@@ -1,8 +1,36 @@
 {
- "updated_at": "2026-12-04 02:56 UTC",
+ "updated_at": "2026-12-05 10:21 UTC",
  "credit": "https://ytzzjx.github.io/",
- "count": 97,
+ "count": 99,
  "stations": [
+  {
+   "name": "回声API",
+   "url": "https://echoapi.net/sign-up",
+   "kind": "公益站 / 注册送 20 / 签到 1 / gemini-3.8-flash",
+   "summary": "公益站，注册送 20、每日签到 1，gemini-3.8-flash 0.2 一次（均为用户提供，与站方公告、公开价目一致）。额度按自定义货币小海螺 🐚 显示；仅限邀请链接注册，需邮箱验证。",
+   "signup": "20（用户提供）",
+   "checkin": "1（用户提供）",
+   "models": "gemini-3.8-flash 0.2 一次（用户提供；公开价目为 [官逆]gemini-3.8-flash 按次 0.2）；公开价目共 107 个模型，回声标准组 1 倍",
+   "entry": "邮箱注册，需邮箱验证，仅限邀请链接注册（走邀请链接）。",
+   "caveat": "注册赠送、签到与模型价格为用户提供，以站内实际显示为准。额度是站内自定义货币小海螺 🐚，10 🐚 = 1 美元额度（站内汇率设置）。按次价与邀请奖励为站方口径，可能随时调整。",
+   "updated": "2026-12-05",
+   "status": "open",
+   "type": "charity"
+  },
+  {
+   "name": "生图小站",
+   "url": "https://llm.lyzm.xyz/sign-up",
+   "kind": "公益生图 / 注册送 10 / 3 个生图模型",
+   "summary": "公益生图站，注册送 10（用户提供）。只有 3 个生图模型，按次计费：gpt-image-2 0.002/次、gpt-image-2.5 0.003/次、gpt-image-2.6 0.0035/次（站内公开价目）。仅限 QQ 邮箱注册（站方公告），额度按人民币显示。",
+   "signup": "10（用户提供）",
+   "checkin": "待确认",
+   "models": "3 个生图模型按次计费：gpt-image-2 ¥0.002/次、gpt-image-2.5 ¥0.003/次、gpt-image-2.6 ¥0.0035/次（站内公开价目）",
+   "entry": "仅限 QQ 邮箱注册，需邮箱验证，有 Turnstile 验证（走邀请链接）。",
+   "caveat": "注册赠送 10 为用户提供，以站内实际显示为准。仅限 QQ 邮箱注册（站方公告）。按次价为站内公开价目，可能随时调整。邀请返利 5 额度与可生成张数为站方口径。",
+   "updated": "2026-12-04",
+   "status": "open",
+   "type": "charity"
+  },
   {
    "name": "TheFirstSnow",
    "url": "https://thefirstsnow.top/sign-up",
