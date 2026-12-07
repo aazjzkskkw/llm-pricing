@@ -1,8 +1,22 @@
 {
- "updated_at": "2026-12-06 10:01 UTC",
+ "updated_at": "2026-12-07 11:09 UTC",
  "credit": "https://ytzzjx.github.io/",
- "count": 99,
+ "count": 100,
  "stations": [
+  {
+   "name": "OpenMinds 公益站",
+   "url": "https://openminds.one/register",
+   "kind": "公益站 / 每日额度 $200 / GPT",
+   "summary": "公益站，每日额度 $200，可用 gpt-6.1-sol、gpt-6-astra（均为用户提供）。邮箱注册，需邮箱验证，仅限白名单邮箱后缀，有 Turnstile 验证；支付入口关闭。",
+   "signup": "待确认",
+   "checkin": "每日额度 $200（用户提供）",
+   "models": "gpt-6.1-sol、gpt-6-astra（用户提供）；模型广场未公开",
+   "entry": "邮箱注册，需邮箱验证，仅限白名单邮箱后缀（Gmail、QQ、163、Outlook、iCloud 等常见邮箱），有 Turnstile 验证（走邀请链接）。",
+   "caveat": "每日额度与模型为用户提供，以站内实际显示为准。额度每天 0 点（北京时间）恢复，服务按现状免费提供，可能调整、限量或停止。站方隐私说明会保存你发出的请求与模型返回内容并用于评估、改进模型效果，请求里不要放密钥、密码等敏感信息。条款限定个人编程使用，禁止倒卖、共享 key 与刷量。",
+   "updated": "2026-12-06",
+   "status": "open",
+   "type": "charity"
+  },
   {
    "name": "回声API",
    "url": "https://echoapi.net/sign-up",
@@ -971,14 +985,14 @@
   },
   {
    "name": "OmniAi",
-   "url": "https://sub.omniai.cc/",
+   "url": "https://sub.omniai.cc/register",
    "kind": "公益站 / 注册送 1888 额度 / 1x GPT",
    "summary": "公益站，注册送 1888 额度（用户提供）。1x 的 GPT 为 gpt-6.2-astra 与 gpt-6.2-sol，智力正常，除了慢没有区别（均为用户提供）。邮箱注册，无需邮箱验证；支付入口关闭。",
    "signup": "1888 额度（用户提供）",
-   "checkin": "待确认",
+   "checkin": "站内设有「每日签到」页（登录后可见），金额待确认",
    "models": "1x GPT：gpt-6.2-astra 与 gpt-6.2-sol，智力正常，除了慢没有区别（均为用户提供）；模型广场未公开",
-   "entry": "邮箱注册，无需邮箱验证；邀请码从 TG 机器人获取。",
-   "caveat": "注册赠送、倍率与模型体验均为用户提供，以站内实际显示为准。模型调用较慢（用户提供）。模型广场未公开，签到信息待确认。",
+   "entry": "邮箱注册，无需邮箱验证；邀请码从 TG 机器人获取（走邀请链接）。",
+   "caveat": "注册赠送、倍率与模型体验均为用户提供，以站内实际显示为准。模型调用较慢（用户提供）。模型广场未公开；站内设有「每日签到」页，签到金额待确认。",
    "updated": "2026-12-02",
    "status": "watch",
    "type": "charity"

@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-06 10:01 UTC",
- "cutoff": "2024-12-06",
+ "updated_at": "2026-12-07 11:09 UTC",
+ "cutoff": "2024-12-07",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -2970,7 +2970,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-06",
-     "old": false
+     "old": true
     },
     {
      "model": "gemini-2.0-pro-exp-02-05",
@@ -3184,7 +3184,7 @@
     }
    ],
    "latest": "2025-12-01",
-   "old_count": 10,
+   "old_count": 11,
    "frontier_models": [],
    "frontier_count": 0,
    "recent_frontier_models": [],
@@ -8154,7 +8154,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-06",
-     "old": false
+     "old": true
     },
     {
      "model": "claude-3-opus-20240229",
@@ -8478,7 +8478,7 @@
     }
    ],
    "latest": "2026-12-01",
-   "old_count": 45,
+   "old_count": 46,
    "frontier_models": [
     "gpt-6-astra",
     "qwen3.8-27b",
@@ -12556,7 +12556,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-06",
-     "old": false
+     "old": true
     },
     {
      "model": "qwen3-235b-a22b",
@@ -12746,7 +12746,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-06",
-     "old": false
+     "old": true
     },
     {
      "model": "DeepSeek-V3",
@@ -12810,7 +12810,7 @@
     }
    ],
    "latest": "2026-11-18",
-   "old_count": 12,
+   "old_count": 14,
    "frontier_models": [
     "gpt-6-astra",
     "gpt-6-astra_promax",
@@ -15096,7 +15096,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-06",
-     "old": false
+     "old": true
     },
     {
      "model": "mistral-small-3-2501",
@@ -15790,7 +15790,7 @@
     }
    ],
    "latest": "2026-12-01",
-   "old_count": 63,
+   "old_count": 64,
    "frontier_models": [
     "gpt-6-astra",
     "qwen3.8-27b",
@@ -19218,7 +19218,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-06",
-     "old": false
+     "old": true
     },
     {
      "model": "MiMo-V2-Flash (Non-reasoning)",
@@ -19332,7 +19332,7 @@
     }
    ],
    "latest": "2026-11-10",
-   "old_count": 2,
+   "old_count": 3,
    "frontier_models": [
     "Claude Fable 5 (Max, Opus 4.8 Fallback)",
     "Claude Fable 5.1 (High, Default Fallback)",
