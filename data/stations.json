@@ -1,8 +1,22 @@
 {
- "updated_at": "2026-12-08 12:56 UTC",
+ "updated_at": "2026-12-09 14:27 UTC",
  "credit": "https://ytzzjx.github.io/",
- "count": 99,
+ "count": 100,
  "stations": [
+  {
+   "name": "KEY RUO 公益站",
+   "url": "https://keyruo.com",
+   "kind": "公益站 / 登录送 100 积分 / TG 群签到领 100 / gpt 与 Claude-opus-5.5",
+   "summary": "公益站，l站完整版登录送 100 积分（青春版不能登录），进 TG 群可签到并领取 100 积分兑换额度（均为用户提供）；邮箱注册本身不自动赠送（用户提供）。可用 gpt 和 Claude-opus-5.5（用户提供）。邮箱注册、无需邮箱验证，支持 Linux DO 登录，无 Turnstile 人机验证，支付入口关闭；接入地址 https://api.keyruo.com。",
+   "signup": "无自动赠送（用户提供：注册不会自动赠送）",
+   "checkin": "进 TG 群签到并领取 100 积分，可兑换额度（用户提供）",
+   "models": "gpt 和 Claude-opus-5.5（用户提供）；模型广场未公开，完整清单与倍率待确认",
+   "entry": "邮箱注册，无需邮箱验证（注册不自动赠送）；支持 Linux DO 登录。",
+   "caveat": "登录送 100 积分、TG 群签到 100 积分与可用模型均为用户提供，以站内实际显示为准。青春版是 l站的 lite 版本，OA 权限有阉割，不是所有站点都允许青春版接入；登录赠送仅限完整版，青春版不能登录（用户提供）。邮箱注册不自动赠送（用户提供）。公开配置未提供模型广场与价目，模型清单、倍率与积分兑换比例未核实。",
+   "updated": "2026-12-09",
+   "status": "open",
+   "type": "charity"
+  },
   {
    "name": "OpenMinds 公益站",
    "url": "https://openminds.one/register",
@@ -299,14 +313,14 @@
   },
   {
    "name": "长春叙",
-   "url": "https://changchunxu.xyz/sign-up",
+   "url": "https://changchunxu.si/sign-up",
    "kind": "公益站 / 注册送 4.16（明天起 1）/ 签到 0.2 左右",
-   "summary": "公益站，注册送 4.16，明天起改为送 1，签到 0.2 左右（用户提供）。gemini-3.8-flash 按次 0.01、gemini-4-argon 按次 0.2；44 个模型，分 ds按次、哈基米按次/按量、小克按次/按量 五组。",
+   "summary": "公益站，注册送 4.16，明天起改为送 1，签到 0.2 左右（用户提供）。已换域名至 changchunxu.si（用户提供）。公开价目 122 个模型、13 个分组，含 Gemini / Claude / DeepSeek 与新增的生图、kimi-k3 等。",
    "signup": "4.16（明天起改为 1，用户提供）",
    "checkin": "0.2 左右（用户提供）",
-   "models": "44 个模型：Gemini（3.8-flash、4-argon、3.5-flash、2.5 系列）/ Claude（opus 4-6~5-5、sonnet 4-5~5、fable-5，分 kiro / 企业 / 酒馆 / 反重力渠道）/ DeepSeek（v4.1-flash、v4-flash、v3.2）",
+   "models": "公开价目 122 个模型、13 个分组（哈基米按次 41、小克按次 37、小克按量 18、哈基米按量 6、ds按次 5、生图 6、minimax语音 4 等）；Gemini / Claude / DeepSeek 按次与按量并存，同名模型多个价位变体",
    "entry": "邮箱注册，需邮箱验证（走邀请链接）。",
-   "caveat": "注册赠送金额、改为 1 的时间与签到金额为用户提供，以站内实际显示为准。创建 API 密钥时必须选分组，否则拉取不到模型。按次与按量计费并存，倍率与渠道差异较大，实际扣费以站内记录为准。",
+   "caveat": "注册赠送金额、改为 1 的时间与签到金额为用户提供，以站内实际显示为准。域名已由 changchunxu.xyz 换至 changchunxu.si（用户提供）；换域名后公开价目大幅扩充（此前接口快照为 44 个模型、5 组），同名模型价位变体多，实际扣费以站内记录为准。创建 API 密钥时必须选分组，否则拉取不到模型。",
    "updated": "2026-10-23",
    "status": "open",
    "type": "charity"

@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-08 12:56 UTC",
- "cutoff": "2024-12-08",
+ "updated_at": "2026-12-09 14:27 UTC",
+ "cutoff": "2024-12-09",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -154,8 +154,8 @@
      "FMath": 41.1,
      "AIME": 92.5,
      "ARC-2": 49.3,
-     "GPQA": 86.8,
-     "SimpleQA": 9.0,
+     "GPQA": 86.9,
+     "SimpleQA": 8.6,
      "old": false,
      "recent_frontier": false
     },
@@ -289,6 +289,28 @@
      "AIME": 100.0,
      "GPQA": 94.2,
      "SimpleQA": 62.2,
+     "old": false,
+     "recent_frontier": false
+    },
+    {
+     "model": "flint-int4-gguf",
+     "org": "Recursive",
+     "released": "2026-10-21",
+     "n": 3,
+     "AIME": 83.1,
+     "GPQA": 70.9,
+     "SimpleQA": 7.3,
+     "old": false,
+     "recent_frontier": false
+    },
+    {
+     "model": "flint",
+     "org": "Recursive",
+     "released": "2026-10-21",
+     "n": 3,
+     "AIME": 82.5,
+     "GPQA": 74.0,
+     "SimpleQA": 6.9,
      "old": false,
      "recent_frontier": false
     },
@@ -434,20 +456,6 @@
      "ARC-2": 61.4,
      "GPQA": 92.7,
      "SimpleQA": 56.0,
-     "old": false,
-     "recent_frontier": false
-    },
-    {
-     "model": "DeepSeek V4.1 Flash",
-     "org": "DeepSeek",
-     "released": "2026-09-09",
-     "n": 6,
-     "WebDev": 1614.0,
-     "FMath": 67.4,
-     "AIME": 98.3,
-     "ARC-2": 72.9,
-     "GPQA": 89.8,
-     "SimpleQA": 42.9,
      "old": false,
      "recent_frontier": false
     }
@@ -6847,6 +6855,16 @@
      "old": false
     },
     {
+     "model": "flint-int4-gguf",
+     "score": 83.1,
+     "org": "Recursive",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-10-21",
+     "old": false
+    },
+    {
      "model": "kimi-k2-thinking-turbo",
      "score": 83.1,
      "org": "Moonshot",
@@ -6854,6 +6872,16 @@
      "pass4": null,
      "cost": null,
      "released": "2025-11-06",
+     "old": false
+    },
+    {
+     "model": "flint",
+     "score": 82.5,
+     "org": "Recursive",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-10-21",
      "old": false
     },
     {
@@ -13709,6 +13737,16 @@
      "old": false
     },
     {
+     "model": "inkling-2-mini",
+     "score": 86.9,
+     "org": "Thinking Machines",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-20",
+     "old": false
+    },
+    {
      "model": "gpt-5.4-mini-2026-03-17",
      "score": 86.9,
      "org": "OpenAI",
@@ -13716,16 +13754,6 @@
      "pass4": null,
      "cost": null,
      "released": "2026-03-17",
-     "old": false
-    },
-    {
-     "model": "inkling-2-mini",
-     "score": 86.8,
-     "org": "Thinking Machines",
-     "agent": null,
-     "pass4": null,
-     "cost": null,
-     "released": "2026-11-20",
      "old": false
     },
     {
@@ -14369,6 +14397,16 @@
      "old": false
     },
     {
+     "model": "flint",
+     "score": 74.0,
+     "org": "Recursive",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-10-21",
+     "old": false
+    },
+    {
      "model": "claude-sonnet-4-5-20250929",
      "score": 73.7,
      "org": "Anthropic",
@@ -14476,6 +14514,16 @@
      "pass4": null,
      "cost": null,
      "released": "2025-10-15",
+     "old": false
+    },
+    {
+     "model": "flint-int4-gguf",
+     "score": 70.9,
+     "org": "Recursive",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-10-21",
      "old": false
     },
     {
@@ -17450,7 +17498,7 @@
     },
     {
      "model": "inkling-2-mini",
-     "score": 9.0,
+     "score": 8.6,
      "org": "Thinking Machines",
      "agent": null,
      "pass4": null,
@@ -17467,6 +17515,26 @@
      "cost": null,
      "released": "2024-07-18",
      "old": true
+    },
+    {
+     "model": "flint-int4-gguf",
+     "score": 7.3,
+     "org": "Recursive",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-10-21",
+     "old": false
+    },
+    {
+     "model": "flint",
+     "score": 6.9,
+     "org": "Recursive",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-10-21",
+     "old": false
     },
     {
      "model": "gpt-4.1-nano-2025-04-14",
