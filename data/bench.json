@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10 16:33 UTC",
- "cutoff": "2024-12-10",
+ "updated_at": "2026-12-11 17:48 UTC",
+ "cutoff": "2024-12-11",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -1956,16 +1956,6 @@
      "pass4": null,
      "cost": null,
      "released": "2025-11-19",
-     "old": false
-    },
-    {
-     "model": "claude-opus-4-5-20251101_128K",
-     "score": 59.1,
-     "org": "Anthropic",
-     "agent": "Letta Code",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-11-24",
      "old": false
     },
     {
@@ -17417,16 +17407,6 @@
      "old": false
     },
     {
-     "model": "claude-haiku-4-5-20251001",
-     "score": 13.2,
-     "org": "Anthropic",
-     "agent": null,
-     "pass4": null,
-     "cost": null,
-     "released": "2025-10-15",
-     "old": false
-    },
-    {
      "model": "gpt-4.1-mini-2025-04-14",
      "score": 12.7,
      "org": "OpenAI",
@@ -20564,7 +20544,7 @@
      "fact": 76.7,
      "answer": 100.0,
      "words": 127.4,
-     "released": "2025-06-10",
+     "released": null,
      "old": false
     },
     {

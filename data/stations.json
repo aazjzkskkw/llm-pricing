@@ -1,8 +1,36 @@
 {
- "updated_at": "2026-12-10 16:33 UTC",
+ "updated_at": "2026-12-11 17:48 UTC",
  "credit": "https://ytzzjx.github.io/",
- "count": 103,
+ "count": 105,
  "stations": [
+  {
+   "name": "Penguin Go",
+   "url": "https://go.penguin.ooo/?invite=tK4Z5xOIB2Wq",
+   "kind": "公益站 / 注册送 50（审核后）/ 签到 100 Gemini 专用 / 反代插件",
+   "summary": "公益站，链接注册送 50 元（通用模型额度），审核之后送 50、注册先送 5；每日签到送 100 元（Gemini 专用额度）（均为用户提供）。站方提供 Magpie 反代插件（用户提供的 GitHub 仓库）。仅支持 PenguinHarness 客户端接入（站方公告）。",
+   "signup": "50 元通用额度（审核后到账，注册先送 5）（用户提供）",
+   "checkin": "100 元 Gemini 专用额度（用户提供）",
+   "models": "公开价目（用户提供，人民币计价）：DeepSeek 工具按次计费——deepseek-asr ¥0.78/小时音频、deepseek-fetch 与 deepseek-search ¥5/1,000 次、deepseek-tts ¥3/10,000 字符；deepseek-flash（deepseek-v4.1-flash-1017）输入 ¥0.6/M、缓存 ¥0.012/M、输出 ¥2.4/M（省 40%）；deepseek-v4-pro（deepseek-v4-pro-0813）输入 ¥2.7/M、缓存 ¥0.09/M、输出 ¥8.1/M（省 40%）。Gemini 系多数 5 折（省 50%）：gemini-3.1-flash-image 输入 ¥1.75/M、图片输出 ¥210/M；3.1-flash-lite 输入 ¥0.875/M；3.1-pro-preview 输入 ¥7/M、输出 ¥42/M；3.5-flash 输入 ¥5.25/M；3.5-flash-lite 输入 ¥1.05/M；3.6-flash 与 3.8-flash 输入 ¥2.625/M（省 75%）；3.8-flash-tts 音频输出 ¥31.5/M；4-argon 输入 ¥14/M、输出 ¥70/M；4-hydrogen 输入 ¥5.25/M；embedding-001 ¥0.525/M、embedding-2 ¥0.7/M；nano-banana-2.1 与 nano-banana-3 图片输出 ¥105/M；omni-1.2-flash 视频输出 ¥42/M。完整清单与倍率以站内为准。",
+   "entry": "邮箱或 GitHub 登录（用户提供），走邀请链接。",
+   "caveat": "注册赠送与签到额度均为用户提供，以站内实际显示为准；「审核之后送 50」的审核标准未说明。模型价目为用户提供，站内优惠横幅为「DeepSeek-4.1F-1017 6 折，Gemini / NanoBanana 模型 5 折」，价目可能随时调整，以站内为准。站方公告默认仅支持 PenguinHarness 客户端接入，第三方客户端需联系管理员；反代插件为第三方脚本，自行评估风险。完整模型清单未核实。",
+   "updated": "2026-12-11",
+   "status": "open",
+   "type": "charity"
+  },
+  {
+   "name": "Solare",
+   "url": "https://me.solare.cc/r/kjz3vecv",
+   "kind": "VPS 专区 / 每日签到 5 / 满 20 天换免费 VPS",
+   "summary": "免费 VPS / 云服务器，每日签到 5，签到满 20 天能换一台免费 VPS（均为用户提供）。免费服务器无需银行卡（站方页面）；额度货币为 Sun，可升级 CPU、内存、磁盘与槽位。",
+   "signup": "待确认",
+   "checkin": "5（用户提供）；签到满 20 天能换一台免费 VPS（用户提供）",
+   "models": "不适用：VPS / 云服务器站点，提供服务器而非 AI 模型",
+   "entry": "走邀请链接注册（邀请路径 /r/；注册方式未核实）。",
+   "caveat": "签到 5 与「满 20 天换免费 VPS」为用户提供，以站内实际显示为准。免费套餐的配置、有效期与续期条件为站方页面口径，可能调整；账号需通过站方审核，审核期间奖励与新服务器会暂停（站方提示）。邀请参数 /r/kjz3vecv 原样保留。",
+   "updated": "2026-12-11",
+   "status": "open",
+   "type": "charity"
+  },
   {
    "name": "GameArtAI 公益站",
    "url": "https://gameartai.top/?invite=requiem",
@@ -448,20 +476,6 @@
    "entry": "通过邀请链接注册，注册开放到 11 月 11 日（用户提供），注册送 1。",
    "caveat": "注册赠送与签到（随机 0.4~1 额度）为用户提供。注册开放到 11 月 11 日（用户提供），过期以站内实际注册状态为准。免费分组的可用模型为实测结果，站方可能随时调整；付费分组倍率与模型以站内模型广场为准。",
    "updated": "2026-10-17",
-   "status": "open",
-   "type": "charity"
-  },
-  {
-   "name": "10API",
-   "url": "https://nextapi.store/login?inv=INVY5KXY1ZN",
-   "kind": "公益站 / 每日签到 10M token",
-   "summary": "公益站，每日签到可得 10M token，可用 deepseek-v4.1-flash 与 glm-5.3-flash（用户提供）。QQ 群 1085268015。",
-   "signup": "未提供",
-   "checkin": "10M token（用户提供）",
-   "models": "deepseek-v4.1-flash / glm-5.3-flash（用户提供）",
-   "entry": "通过邀请链接注册；QQ 群 1085268015。",
-   "caveat": "签到额度与可用模型为用户提供，以站内实际显示为准。",
-   "updated": "2026-10-16",
    "status": "open",
    "type": "charity"
   },
@@ -1261,6 +1275,20 @@
    "caveat": "付费站。自动切换的具体策略待确认；L 站好评赠送我没领过，条件以站内说明为准。各渠道的智力状态以群内展示为准，可能滞后。站长称会主动检测渠道并对掺水或投毒退款，这是站方自述，我没有独立验证。",
    "updated": "2026-08-14",
    "status": "watch",
+   "type": "paid"
+  },
+  {
+   "name": "Ninek中转",
+   "url": "https://ninek.eu.cc/register?inviteCode=EA7G0R",
+   "kind": "付费站 / 鸡蛋 / 注册送 5 / 签到 1-5",
+   "summary": "付费站（鸡蛋，展示在公益区），GitHub 与 linux.sb 登录（用户提供）。注册送 5；签到每天 1-5：签到活动有效期 15 天，持续到周日结束，之后恢复日常签到额度（均为用户提供）。最近是无限使用，没额度了可以找站长加（用户提供）。",
+   "signup": "5（用户提供）",
+   "checkin": "每天 1-5（用户提供）；签到活动有效期 15 天、持续到周日结束，之后恢复日常签到额度",
+   "models": "待确认（用户提供：最近是无限使用）",
+   "entry": "GitHub 与 linux.sb 登录（用户提供），走邀请链接（邀请参数 inviteCode）。",
+   "caveat": "鸡蛋分组（用户点名）：只薅注册赠送与签到等免费额度，付费体验没验证过，充值请谨慎。注册赠送、签到额度与「无限使用」均为用户提供，以站内实际显示为准；签到活动有效期 15 天且周日截止，恢复后的日常签到额度未说明。用户提醒：记得调用，小心删额度（用户提供）。模型清单、倍率与货币单位未核实。",
+   "updated": "2026-12-11",
+   "status": "avoid",
    "type": "paid"
   },
   {
