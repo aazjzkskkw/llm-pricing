@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11 17:48 UTC",
- "cutoff": "2024-12-11",
+ "updated_at": "2026-12-12 16:39 UTC",
+ "cutoff": "2024-12-12",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -123,6 +123,30 @@
      "recent_frontier": true
     },
     {
+     "model": "muse-ember-1.1",
+     "org": "Meta AI",
+     "released": "2026-12-08",
+     "n": 4,
+     "FMath": 80.0,
+     "AIME": 99.7,
+     "GPQA": 92.3,
+     "SimpleQA": 29.6,
+     "old": false,
+     "recent_frontier": false
+    },
+    {
+     "model": "Qwen4-35B-A3B",
+     "org": "Alibaba",
+     "released": "2026-12-04",
+     "n": 4,
+     "FMath": 49.5,
+     "AIME": 96.7,
+     "GPQA": 88.0,
+     "SimpleQA": 12.9,
+     "old": false,
+     "recent_frontier": false
+    },
+    {
      "model": "Ergo",
      "org": "Amazon",
      "released": "2026-12-01",
@@ -243,6 +267,17 @@
      "n": 2,
      "FMath": 72.6,
      "AIME": 98.9,
+     "old": false,
+     "recent_frontier": false
+    },
+    {
+     "model": "hy4-fp8-modal",
+     "org": "Tencent",
+     "released": "2026-11-04",
+     "n": 3,
+     "AIME": 100.0,
+     "GPQA": 91.3,
+     "SimpleQA": 61.3,
      "old": false,
      "recent_frontier": false
     },
@@ -472,7 +507,7 @@
    "recent_frontier_count": 2,
    "featured": true,
    "old_count": 0,
-   "latest": "2026-12-01"
+   "latest": "2026-12-08"
   },
   {
    "id": "metr_time_horizons_external",
@@ -3038,7 +3073,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-11",
-     "old": false
+     "old": true
     },
     {
      "model": "qwen-max-2025-01-25",
@@ -3182,7 +3217,7 @@
     }
    ],
    "latest": "2025-12-01",
-   "old_count": 11,
+   "old_count": 12,
    "frontier_models": [],
    "frontier_count": 0,
    "recent_frontier_models": [],
@@ -4835,6 +4870,16 @@
      "old": false
     },
     {
+     "model": "muse-ember-1.1",
+     "score": 80.0,
+     "org": "Meta AI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-08",
+     "old": false
+    },
+    {
      "model": "claude-opus-4-8",
      "score": 80.0,
      "org": "Anthropic",
@@ -5252,6 +5297,16 @@
      "pass4": null,
      "cost": null,
      "released": "2025-12-17",
+     "old": false
+    },
+    {
+     "model": "Qwen4-35B-A3B",
+     "score": 49.5,
+     "org": "Alibaba",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-04",
      "old": false
     },
     {
@@ -5735,7 +5790,7 @@
      "old": true
     }
    ],
-   "latest": "2026-12-01",
+   "latest": "2026-12-08",
    "old_count": 4,
    "frontier_models": [
     "gpt-6-astra",
@@ -5774,6 +5829,16 @@
     }
    ],
    "rows": [
+    {
+     "model": "hy4-fp8-modal",
+     "score": 100.0,
+     "org": "Tencent",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-04",
+     "old": false
+    },
     {
      "model": "gpt-6.2-sol",
      "score": 100.0,
@@ -5972,6 +6037,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-04-23",
+     "old": false
+    },
+    {
+     "model": "muse-ember-1.1",
+     "score": 99.7,
+     "org": "Meta AI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-08",
      "old": false
     },
     {
@@ -6252,6 +6327,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-07-16",
+     "old": false
+    },
+    {
+     "model": "Qwen4-35B-A3B",
+     "score": 96.7,
+     "org": "Alibaba",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-04",
      "old": false
     },
     {
@@ -6772,6 +6857,16 @@
      "pass4": null,
      "cost": null,
      "released": "2025-06-17",
+     "old": false
+    },
+    {
+     "model": "gemma-4-31B-it-self-hosted",
+     "score": 84.4,
+     "org": "Google DeepMind",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-04-02",
      "old": false
     },
     {
@@ -8495,7 +8590,7 @@
      "old": true
     }
    ],
-   "latest": "2026-12-01",
+   "latest": "2026-12-08",
    "old_count": 46,
    "frontier_models": [
     "gpt-6-astra",
@@ -12784,7 +12879,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-11",
-     "old": false
+     "old": true
     },
     {
      "model": "o1-mini-2024-09-12",
@@ -12828,7 +12923,7 @@
     }
    ],
    "latest": "2026-11-18",
-   "old_count": 14,
+   "old_count": 15,
    "frontier_models": [
     "gpt-6-astra",
     "gpt-6-astra_promax",
@@ -13237,6 +13332,16 @@
      "old": false
     },
     {
+     "model": "muse-ember-1.1",
+     "score": 92.3,
+     "org": "Meta AI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-08",
+     "old": false
+    },
+    {
      "model": "qwen3.8-max-0902",
      "score": 92.3,
      "org": "Alibaba",
@@ -13294,6 +13399,16 @@
      "pass4": null,
      "cost": null,
      "released": "2025-12-11",
+     "old": false
+    },
+    {
+     "model": "hy4-fp8-modal",
+     "score": 91.3,
+     "org": "Tencent",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-04",
      "old": false
     },
     {
@@ -13647,6 +13762,16 @@
      "old": false
     },
     {
+     "model": "Qwen4-35B-A3B",
+     "score": 88.0,
+     "org": "Alibaba",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-04",
+     "old": false
+    },
+    {
      "model": "kimi-k2.7-code",
      "score": 87.9,
      "org": "Moonshot",
@@ -13744,6 +13869,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-03-17",
+     "old": false
+    },
+    {
+     "model": "gemma-4-31B-it-self-hosted",
+     "score": 86.6,
+     "org": "Google DeepMind",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-04-02",
      "old": false
     },
     {
@@ -15827,7 +15962,7 @@
      "old": false
     }
    ],
-   "latest": "2026-12-01",
+   "latest": "2026-12-08",
    "old_count": 64,
    "frontier_models": [
     "gpt-6-astra",
@@ -16667,6 +16802,16 @@
      "old": false
     },
     {
+     "model": "hy4-fp8-modal",
+     "score": 61.3,
+     "org": "Tencent",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-04",
+     "old": false
+    },
+    {
      "model": "gpt-6-sol",
      "score": 60.7,
      "org": "OpenAI",
@@ -17257,6 +17402,16 @@
      "old": false
     },
     {
+     "model": "muse-ember-1.1",
+     "score": 29.6,
+     "org": "Meta AI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-08",
+     "old": false
+    },
+    {
      "model": "gpt-5.4-mini-2026-03-17",
      "score": 29.4,
      "org": "OpenAI",
@@ -17407,6 +17562,16 @@
      "old": false
     },
     {
+     "model": "Qwen4-35B-A3B",
+     "score": 12.9,
+     "org": "Alibaba",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-04",
+     "old": false
+    },
+    {
      "model": "gpt-4.1-mini-2025-04-14",
      "score": 12.7,
      "org": "OpenAI",
@@ -17454,6 +17619,16 @@
      "pass4": null,
      "cost": null,
      "released": "2025-08-07",
+     "old": false
+    },
+    {
+     "model": "gemma-4-31B-it-self-hosted",
+     "score": 10.9,
+     "org": "Google DeepMind",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-04-02",
      "old": false
     },
     {
@@ -17527,7 +17702,7 @@
      "old": false
     }
    ],
-   "latest": "2026-12-01",
+   "latest": "2026-12-08",
    "old_count": 3,
    "frontier_models": [
     "gpt-6-astra",
