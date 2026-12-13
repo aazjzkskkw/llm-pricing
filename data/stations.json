@@ -1,8 +1,22 @@
 {
- "updated_at": "2026-12-12 16:39 UTC",
+ "updated_at": "2026-12-13 15:42 UTC",
  "credit": "https://ytzzjx.github.io/",
- "count": 105,
+ "count": 106,
  "stations": [
+  {
+   "name": "贾维斯公益站",
+   "url": "https://jarvisai.to/register",
+   "kind": "公益站 / 签到送 300 / gpt-6.3-astra / 上下文 27w",
+   "summary": "公益站，签到送 300（用户提供）。有 gpt-6.3-astra，注意上下文限制 27w（用户提供）。邮箱注册需验证，仅限白名单邮箱后缀，有 Turnstile 验证；支付入口关闭。",
+   "signup": "待确认",
+   "checkin": "300（用户提供）；站方首页称连签越久越多",
+   "models": "gpt-6.3-astra（用户提供；站方称 Astra 额度含 6.3）；上下文限制 27w（用户提供）；模型广场未开启，完整清单未核实",
+   "entry": "邮箱注册，需邮箱验证，仅限 16 个白名单邮箱后缀，有 Turnstile 验证（站方页面）；走邀请链接。",
+   "caveat": "签到 300、gpt-6.3-astra 与上下文限制 27w 为用户提供，以站内实际显示为准。站方用户守则：账号和密钥只限本人写代码用，不得转卖、出租或分享；不得用脚本或小号批量刷签到、刷补给箱、刷邀请，查实后封号并收回额度；同一个人只保留最早注册的账号，后注册的会被停用。站方数据条款：会记录发给模型的内容和模型的回复，并用于研究和提升 AI 模型的表现，请勿贴密码、密钥、证件号码或无权外传的代码资料。",
+   "updated": "2026-12-13",
+   "status": "open",
+   "type": "charity"
+  },
   {
    "name": "Penguin Go",
    "url": "https://go.penguin.ooo/?invite=tK4Z5xOIB2Wq",
