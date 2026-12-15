@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14 17:00 UTC",
- "cutoff": "2024-12-14",
+ "updated_at": "2026-12-15 21:21 UTC",
+ "cutoff": "2024-12-15",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -121,6 +121,18 @@
      "SimpleQA": 72.2,
      "old": false,
      "recent_frontier": true
+    },
+    {
+     "model": "gpt-6.3-astra",
+     "org": "OpenAI",
+     "released": "2026-12-11",
+     "n": 4,
+     "FMath": 94.4,
+     "AIME": 100.0,
+     "GPQA": 96.5,
+     "SimpleQA": 76.4,
+     "old": false,
+     "recent_frontier": false
     },
     {
      "model": "muse-ember-1.1",
@@ -507,7 +519,7 @@
    "recent_frontier_count": 2,
    "featured": true,
    "old_count": 0,
-   "latest": "2026-12-08"
+   "latest": "2026-12-11"
   },
   {
    "id": "metr_time_horizons_external",
@@ -4650,6 +4662,16 @@
      "old": false
     },
     {
+     "model": "gpt-6.3-astra",
+     "score": 94.4,
+     "org": "OpenAI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-11",
+     "old": false
+    },
+    {
      "model": "gpt-6.1-sol",
      "score": 93.7,
      "org": "OpenAI",
@@ -5790,7 +5812,7 @@
      "old": true
     }
    ],
-   "latest": "2026-12-08",
+   "latest": "2026-12-11",
    "old_count": 4,
    "frontier_models": [
     "gpt-6-astra",
@@ -5829,6 +5851,16 @@
     }
    ],
    "rows": [
+    {
+     "model": "gpt-6.3-astra",
+     "score": 100.0,
+     "org": "OpenAI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-11",
+     "old": false
+    },
     {
      "model": "hy4-fp8-modal",
      "score": 100.0,
@@ -8590,7 +8622,7 @@
      "old": true
     }
    ],
-   "latest": "2026-12-08",
+   "latest": "2026-12-11",
    "old_count": 48,
    "frontier_models": [
     "gpt-6-astra",
@@ -12982,6 +13014,16 @@
      "old": false
     },
     {
+     "model": "gpt-6.3-astra",
+     "score": 96.5,
+     "org": "OpenAI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-11",
+     "old": false
+    },
+    {
      "model": "gemini-4-carbon",
      "score": 96.5,
      "org": "Google DeepMind",
@@ -15962,7 +16004,7 @@
      "old": false
     }
    ],
-   "latest": "2026-12-08",
+   "latest": "2026-12-11",
    "old_count": 66,
    "frontier_models": [
     "gpt-6-astra",
@@ -16619,6 +16661,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-11-10",
+     "old": false
+    },
+    {
+     "model": "gpt-6.3-astra",
+     "score": 76.4,
+     "org": "OpenAI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-11",
      "old": false
     },
     {
@@ -17702,7 +17754,7 @@
      "old": false
     }
    ],
-   "latest": "2026-12-08",
+   "latest": "2026-12-11",
    "old_count": 3,
    "frontier_models": [
     "gpt-6-astra",
