@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16 13:16 UTC",
- "cutoff": "2024-12-16",
+ "updated_at": "2026-12-17 08:11 UTC",
+ "cutoff": "2024-12-17",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -286,7 +286,8 @@
      "model": "hy4-fp8-modal",
      "org": "Tencent",
      "released": "2026-11-04",
-     "n": 3,
+     "n": 4,
+     "FMath": 83.2,
      "AIME": 100.0,
      "GPQA": 91.3,
      "SimpleQA": 61.3,
@@ -4862,6 +4863,16 @@
      "old": false
     },
     {
+     "model": "hy4-fp8-modal",
+     "score": 83.2,
+     "org": "Tencent",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-11-04",
+     "old": false
+    },
+    {
      "model": "gpt-5.4-pro-2026-03-05",
      "score": 82.5,
      "org": "OpenAI",
@@ -5412,6 +5423,16 @@
      "old": false
     },
     {
+     "model": "gemma-4-31B-it-self-hosted",
+     "score": 40.0,
+     "org": "Google DeepMind",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-04-02",
+     "old": false
+    },
+    {
      "model": "gpt-5.6-luna_none",
      "score": 39.6,
      "org": "OpenAI",
@@ -5529,6 +5550,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-02-13",
+     "old": false
+    },
+    {
+     "model": "gemma-4-31B-it-qat-w4a16-ct",
+     "score": 30.9,
+     "org": "Google DeepMind",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-06-05",
      "old": false
     },
     {
@@ -7029,6 +7060,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-02-17",
+     "old": false
+    },
+    {
+     "model": "gemma-4-31B-it-qat-w4a16-ct",
+     "score": 81.7,
+     "org": "Google DeepMind",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-06-05",
      "old": false
     },
     {
@@ -14024,6 +14065,16 @@
      "old": false
     },
     {
+     "model": "gemma-4-31B-it-qat-w4a16-ct",
+     "score": 85.2,
+     "org": "Google DeepMind",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-06-05",
+     "old": false
+    },
+    {
      "model": "qwen3.6-27b_none",
      "score": 84.8,
      "org": "Alibaba",
@@ -17684,13 +17735,13 @@
      "old": false
     },
     {
-     "model": "gemma-4-31b-it",
-     "score": 10.4,
+     "model": "gemma-4-31B-it-qat-w4a16-ct",
+     "score": 10.2,
      "org": "Google DeepMind",
      "agent": null,
      "pass4": null,
      "cost": null,
-     "released": "2026-04-02",
+     "released": "2026-06-05",
      "old": false
     },
     {
