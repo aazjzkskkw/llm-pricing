@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-17 08:11 UTC",
- "cutoff": "2024-12-17",
+ "updated_at": "2026-12-18 07:52 UTC",
+ "cutoff": "2024-12-18",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -123,12 +123,13 @@
      "recent_frontier": true
     },
     {
-     "model": "gpt-6.3-astra",
+     "model": "GPT-6.3 Astra",
      "org": "OpenAI",
      "released": "2026-12-11",
-     "n": 4,
+     "n": 5,
      "FMath": 94.4,
      "AIME": 100.0,
+     "ARC-2": 95.8,
      "GPQA": 96.5,
      "SimpleQA": 76.4,
      "old": false,
@@ -793,7 +794,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-17",
-     "old": false
+     "old": true
     },
     {
      "model": "gemini-2.5-pro-preview-06-05",
@@ -987,7 +988,7 @@
     }
    ],
    "latest": "2026-04-07",
-   "old_count": 13,
+   "old_count": 14,
    "frontier_models": [],
    "frontier_count": 0,
    "recent_frontier_models": [],
@@ -2776,7 +2777,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-17",
-     "old": false
+     "old": true
     },
     {
      "model": "claude-sonnet-4-20250514_32K",
@@ -3230,7 +3231,7 @@
     }
    ],
    "latest": "2025-12-01",
-   "old_count": 12,
+   "old_count": 13,
    "frontier_models": [],
    "frontier_count": 0,
    "recent_frontier_models": [],
@@ -5750,7 +5751,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-17",
-     "old": false
+     "old": true
     },
     {
      "model": "claude-opus-4-1-20250805_32K",
@@ -5844,7 +5845,7 @@
     }
    ],
    "latest": "2026-12-11",
-   "old_count": 4,
+   "old_count": 5,
    "frontier_models": [
     "gpt-6-astra",
     "qwen3.8-max",
@@ -7200,7 +7201,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-17",
-     "old": false
+     "old": true
     },
     {
      "model": "qwen3-max-2025-09-23",
@@ -8664,7 +8665,7 @@
     }
    ],
    "latest": "2026-12-11",
-   "old_count": 48,
+   "old_count": 49,
    "frontier_models": [
     "gpt-6-astra",
     "qwen3.8-27b",
@@ -8712,6 +8713,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-11-17",
+     "old": false
+    },
+    {
+     "model": "GPT-6.3 Astra",
+     "score": 95.8,
+     "org": "OpenAI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-11",
      "old": false
     },
     {
@@ -8952,16 +8963,6 @@
      "pass4": null,
      "cost": null,
      "released": "2026-10-17",
-     "old": false
-    },
-    {
-     "model": "Gemini 3.1 Pro (Preview",
-     "score": 77.1,
-     "org": "Google DeepMind",
-     "agent": null,
-     "pass4": null,
-     "cost": null,
-     "released": "2026-02-19",
      "old": false
     },
     {
@@ -10145,7 +10146,7 @@
      "old": false
     }
    ],
-   "latest": "2026-11-20",
+   "latest": "2026-12-11",
    "old_count": 4,
    "frontier_models": [
     "Claude Fable 5",
@@ -10312,6 +10313,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-11-18",
+     "old": false
+    },
+    {
+     "model": "GPT-6.3 Astra",
+     "score": 98.5,
+     "org": "OpenAI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-11",
      "old": false
     },
     {
@@ -11272,7 +11283,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-17",
-     "old": false
+     "old": true
     },
     {
      "model": "Claude Opus 4 (Thinking 8K)",
@@ -11735,8 +11746,8 @@
      "old": false
     }
    ],
-   "latest": "2026-11-20",
-   "old_count": 3,
+   "latest": "2026-12-11",
+   "old_count": 4,
    "frontier_models": [
     "Claude Fable 5",
     "Claude Fable 5.1",
@@ -11862,6 +11873,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-09-01",
+     "old": false
+    },
+    {
+     "model": "gpt-6.3-astra",
+     "score": 0.9,
+     "org": "OpenAI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-11",
      "old": false
     },
     {
@@ -12455,16 +12476,6 @@
      "old": false
     },
     {
-     "model": "gemini-2.5-pro-exp-03-25",
-     "score": 0.5,
-     "org": "Google DeepMind",
-     "agent": null,
-     "pass4": null,
-     "cost": null,
-     "released": "2025-03-25",
-     "old": false
-    },
-    {
      "model": "gemini-2.5-pro-preview-03-25",
      "score": 0.5,
      "org": "Google DeepMind",
@@ -12662,7 +12673,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-17",
-     "old": false
+     "old": true
     },
     {
      "model": "DeepSeek-V3.1",
@@ -12995,8 +13006,8 @@
      "old": true
     }
    ],
-   "latest": "2026-11-18",
-   "old_count": 16,
+   "latest": "2026-12-11",
+   "old_count": 17,
    "frontier_models": [
     "gpt-6-astra",
     "gpt-6-astra_promax",
@@ -14492,7 +14503,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-17",
-     "old": false
+     "old": true
     },
     {
      "model": "claude-opus-4-1-20250805_27K",
@@ -16056,7 +16067,7 @@
     }
    ],
    "latest": "2026-12-11",
-   "old_count": 66,
+   "old_count": 67,
    "frontier_models": [
     "gpt-6-astra",
     "qwen3.8-27b",
@@ -16484,7 +16495,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-17",
-     "old": false
+     "old": true
     },
     {
      "model": "claude-opus-4-1-20250805",
@@ -16648,7 +16659,7 @@
     }
    ],
    "latest": "2026-10-07",
-   "old_count": 5,
+   "old_count": 6,
    "frontier_models": [
     "GPT 6 Astra",
     "Gemini 3.8 Flash"
@@ -17272,7 +17283,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-17",
-     "old": false
+     "old": true
     },
     {
      "model": "glm-5.3",
@@ -17806,7 +17817,7 @@
     }
    ],
    "latest": "2026-12-11",
-   "old_count": 3,
+   "old_count": 4,
    "frontier_models": [
     "gpt-6-astra",
     "qwen3.8-27b",
@@ -19177,16 +19188,6 @@
      "old": false
     },
     {
-     "model": "GPT-5 mini",
-     "score": 39.2,
-     "org": "OpenAI",
-     "agent": null,
-     "pass4": null,
-     "cost": null,
-     "released": "2025-08-07",
-     "old": false
-    },
-    {
      "model": "Magistral Medium 1.2",
      "score": 39.2,
      "org": "Mistral AI",
@@ -19204,6 +19205,16 @@
      "pass4": null,
      "cost": null,
      "released": "2025-03-24",
+     "old": false
+    },
+    {
+     "model": "GPT-5 mini",
+     "score": 39.0,
+     "org": "OpenAI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2025-08-07",
      "old": false
     },
     {
