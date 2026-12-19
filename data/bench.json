@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-18 07:52 UTC",
- "cutoff": "2024-12-18",
+ "updated_at": "2026-12-19 07:35 UTC",
+ "cutoff": "2024-12-19",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -121,6 +121,18 @@
      "SimpleQA": 72.2,
      "old": false,
      "recent_frontier": true
+    },
+    {
+     "model": "mistral-5-0-flash",
+     "org": "Mistral AI,Nvidia",
+     "released": "2026-12-17",
+     "n": 4,
+     "FMath": 82.1,
+     "AIME": 100.0,
+     "GPQA": 93.6,
+     "SimpleQA": 29.6,
+     "old": false,
+     "recent_frontier": false
     },
     {
      "model": "GPT-6.3 Astra",
@@ -521,7 +533,7 @@
    "recent_frontier_count": 2,
    "featured": true,
    "old_count": 0,
-   "latest": "2026-12-11"
+   "latest": "2026-12-17"
   },
   {
    "id": "metr_time_horizons_external",
@@ -4884,6 +4896,16 @@
      "old": false
     },
     {
+     "model": "mistral-5-0-flash",
+     "score": 82.1,
+     "org": "Mistral AI,Nvidia",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-17",
+     "old": false
+    },
+    {
      "model": "muse-wonder-1.0",
      "score": 82.1,
      "org": "Meta AI",
@@ -5844,7 +5866,7 @@
      "old": true
     }
    ],
-   "latest": "2026-12-11",
+   "latest": "2026-12-17",
    "old_count": 5,
    "frontier_models": [
     "gpt-6-astra",
@@ -5883,6 +5905,16 @@
     }
    ],
    "rows": [
+    {
+     "model": "mistral-5-0-flash",
+     "score": 100.0,
+     "org": "Mistral AI,Nvidia",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-17",
+     "old": false
+    },
     {
      "model": "gpt-6.3-astra",
      "score": 100.0,
@@ -8664,7 +8696,7 @@
      "old": true
     }
    ],
-   "latest": "2026-12-11",
+   "latest": "2026-12-17",
    "old_count": 49,
    "frontier_models": [
     "gpt-6-astra",
@@ -9183,6 +9215,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-10-15",
+     "old": false
+    },
+    {
+     "model": "Amazon Ergo 1.0",
+     "score": 55.4,
+     "org": "Amazon",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-01",
      "old": false
     },
     {
@@ -10723,6 +10765,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-07-08",
+     "old": false
+    },
+    {
+     "model": "Amazon Ergo 1.0",
+     "score": 87.0,
+     "org": "Amazon",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-01",
      "old": false
     },
     {
@@ -13313,6 +13365,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-04-23",
+     "old": false
+    },
+    {
+     "model": "mistral-5-0-flash",
+     "score": 93.6,
+     "org": "Mistral AI,Nvidia",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-17",
      "old": false
     },
     {
@@ -16066,7 +16128,7 @@
      "old": false
     }
    ],
-   "latest": "2026-12-11",
+   "latest": "2026-12-17",
    "old_count": 67,
    "frontier_models": [
     "gpt-6-astra",
@@ -17516,6 +17578,16 @@
      "old": false
     },
     {
+     "model": "mistral-5-0-flash",
+     "score": 29.6,
+     "org": "Mistral AI,Nvidia",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-17",
+     "old": false
+    },
+    {
      "model": "muse-ember-1.1",
      "score": 29.6,
      "org": "Meta AI",
@@ -17816,7 +17888,7 @@
      "old": false
     }
    ],
-   "latest": "2026-12-11",
+   "latest": "2026-12-17",
    "old_count": 4,
    "frontier_models": [
     "gpt-6-astra",
