@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20 07:44 UTC",
- "cutoff": "2024-12-20",
+ "updated_at": "2026-12-21 08:34 UTC",
+ "cutoff": "2024-12-21",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -121,6 +121,30 @@
      "SimpleQA": 72.2,
      "old": false,
      "recent_frontier": true
+    },
+    {
+     "model": "Muse-Glimmer-1.5-30B",
+     "org": "Meta AI",
+     "released": "2026-12-18",
+     "n": 4,
+     "FMath": 74.7,
+     "AIME": 99.4,
+     "GPQA": 90.3,
+     "SimpleQA": 12.5,
+     "old": false,
+     "recent_frontier": false
+    },
+    {
+     "model": "Muse-Glimmer-1.5-30B-GGUF",
+     "org": "Meta AI",
+     "released": "2026-12-18",
+     "n": 4,
+     "FMath": 68.8,
+     "AIME": 99.2,
+     "GPQA": 89.0,
+     "SimpleQA": 11.8,
+     "old": false,
+     "recent_frontier": false
     },
     {
      "model": "mistral-5-0-flash",
@@ -505,20 +529,6 @@
      "SimpleQA": 41.4,
      "old": false,
      "recent_frontier": false
-    },
-    {
-     "model": "Grok 4.7",
-     "org": "xAI",
-     "released": "2026-09-21",
-     "n": 6,
-     "WebDev": 1637.5,
-     "FMath": 53.0,
-     "AIME": 98.1,
-     "ARC-2": 61.4,
-     "GPQA": 92.7,
-     "SimpleQA": 56.0,
-     "old": false,
-     "recent_frontier": false
     }
    ],
    "frontier_models": [
@@ -533,7 +543,7 @@
    "recent_frontier_count": 2,
    "featured": true,
    "old_count": 0,
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   {
    "id": "metr_time_horizons_external",
@@ -4996,6 +5006,16 @@
      "old": false
     },
     {
+     "model": "Muse-Glimmer-1.5-30B",
+     "score": 74.7,
+     "org": "Meta AI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-18",
+     "old": false
+    },
+    {
      "model": "qwen3.8-max",
      "score": 74.7,
      "org": "Alibaba",
@@ -5093,6 +5113,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-10-15",
+     "old": false
+    },
+    {
+     "model": "Muse-Glimmer-1.5-30B-GGUF",
+     "score": 68.8,
+     "org": "Meta AI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-18",
      "old": false
     },
     {
@@ -5866,7 +5896,7 @@
      "old": true
     }
    ],
-   "latest": "2026-12-17",
+   "latest": "2026-12-18",
    "old_count": 5,
    "frontier_models": [
     "gpt-6-astra",
@@ -6166,6 +6196,16 @@
      "old": false
     },
     {
+     "model": "Muse-Glimmer-1.5-30B",
+     "score": 99.4,
+     "org": "Meta AI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-18",
+     "old": false
+    },
+    {
      "model": "mistral-large-4-0-oss",
      "score": 99.4,
      "org": "Mistral AI",
@@ -6203,6 +6243,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-08-02",
+     "old": false
+    },
+    {
+     "model": "Muse-Glimmer-1.5-30B-GGUF",
+     "score": 99.2,
+     "org": "Meta AI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-18",
      "old": false
     },
     {
@@ -8696,7 +8746,7 @@
      "old": true
     }
    ],
-   "latest": "2026-12-17",
+   "latest": "2026-12-18",
    "old_count": 49,
    "frontier_models": [
     "gpt-6-astra",
@@ -13698,6 +13748,16 @@
      "old": false
     },
     {
+     "model": "Muse-Glimmer-1.5-30B",
+     "score": 90.3,
+     "org": "Meta AI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-18",
+     "old": false
+    },
+    {
      "model": "mistral-large-4-0-oss",
      "score": 90.2,
      "org": "Mistral AI",
@@ -13815,6 +13875,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-08-14",
+     "old": false
+    },
+    {
+     "model": "Muse-Glimmer-1.5-30B-GGUF",
+     "score": 89.0,
+     "org": "Meta AI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-18",
      "old": false
     },
     {
@@ -16128,7 +16198,7 @@
      "old": false
     }
    ],
-   "latest": "2026-12-17",
+   "latest": "2026-12-18",
    "old_count": 67,
    "frontier_models": [
     "gpt-6-astra",
@@ -17788,6 +17858,26 @@
      "old": false
     },
     {
+     "model": "Muse-Glimmer-1.5-30B",
+     "score": 12.5,
+     "org": "Meta AI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-18",
+     "old": false
+    },
+    {
+     "model": "Muse-Glimmer-1.5-30B-GGUF",
+     "score": 11.8,
+     "org": "Meta AI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-18",
+     "old": false
+    },
+    {
      "model": "gpt-5.4-nano-2026-03-17",
      "score": 11.7,
      "org": "OpenAI",
@@ -17888,7 +17978,7 @@
      "old": false
     }
    ],
-   "latest": "2026-12-17",
+   "latest": "2026-12-18",
    "old_count": 4,
    "frontier_models": [
     "gpt-6-astra",
