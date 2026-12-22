@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-21 08:34 UTC",
- "cutoff": "2024-12-21",
+ "updated_at": "2026-12-22 08:35 UTC",
+ "cutoff": "2024-12-22",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -109,18 +109,36 @@
      "recent_frontier": true
     },
     {
-     "model": "Claude Opus 5.5",
-     "org": "Anthropic",
-     "released": "2026-09-22",
-     "n": 6,
-     "WebDev": 1820.3,
-     "FMath": 91.2,
+     "model": "gpt-ada",
+     "org": "OpenAI",
+     "released": "2026-12-21",
+     "n": 4,
+     "FMath": 94.4,
      "AIME": 100.0,
-     "ARC-2": 93.3,
-     "GPQA": 90.6,
-     "SimpleQA": 72.2,
+     "GPQA": 96.4,
+     "SimpleQA": 78.9,
      "old": false,
-     "recent_frontier": true
+     "recent_frontier": false
+    },
+    {
+     "model": "claude-sonnet-5-6",
+     "org": "Anthropic",
+     "released": "2026-12-21",
+     "n": 2,
+     "AIME": 100.0,
+     "SimpleQA": 72.4,
+     "old": false,
+     "recent_frontier": false
+    },
+    {
+     "model": "claude-opus-5-6",
+     "org": "Anthropic",
+     "released": "2026-12-21",
+     "n": 2,
+     "AIME": 100.0,
+     "SimpleQA": 89.1,
+     "old": false,
+     "recent_frontier": false
     },
     {
      "model": "Muse-Glimmer-1.5-30B",
@@ -155,6 +173,18 @@
      "AIME": 100.0,
      "GPQA": 93.6,
      "SimpleQA": 29.6,
+     "old": false,
+     "recent_frontier": false
+    },
+    {
+     "model": "mistral-5-0-nano",
+     "org": "Mistral AI,Nvidia",
+     "released": "2026-12-17",
+     "n": 4,
+     "FMath": 77.5,
+     "AIME": 100.0,
+     "GPQA": 91.4,
+     "SimpleQA": 14.7,
      "old": false,
      "recent_frontier": false
     },
@@ -501,49 +531,19 @@
      "SimpleQA": 46.5,
      "old": false,
      "recent_frontier": false
-    },
-    {
-     "model": "GPT-6 Sol",
-     "org": "OpenAI",
-     "released": "2026-09-22",
-     "n": 6,
-     "WebDev": 1689.3,
-     "FMath": 89.8,
-     "AIME": 100.0,
-     "ARC-2": 89.6,
-     "GPQA": 94.3,
-     "SimpleQA": 60.7,
-     "old": false,
-     "recent_frontier": false
-    },
-    {
-     "model": "GPT-6 Luna",
-     "org": "OpenAI",
-     "released": "2026-09-22",
-     "n": 6,
-     "WebDev": 1582.0,
-     "FMath": 78.9,
-     "AIME": 98.9,
-     "ARC-2": 59.3,
-     "GPQA": 90.5,
-     "SimpleQA": 41.4,
-     "old": false,
-     "recent_frontier": false
     }
    ],
    "frontier_models": [
-    "Claude Fable 5.2",
-    "Claude Opus 5.5"
+    "Claude Fable 5.2"
    ],
-   "frontier_count": 2,
+   "frontier_count": 1,
    "recent_frontier_models": [
-    "Claude Fable 5.2",
-    "Claude Opus 5.5"
+    "Claude Fable 5.2"
    ],
-   "recent_frontier_count": 2,
+   "recent_frontier_count": 1,
    "featured": true,
    "old_count": 0,
-   "latest": "2026-12-18"
+   "latest": "2026-12-21"
   },
   {
    "id": "metr_time_horizons_external",
@@ -4696,6 +4696,16 @@
      "old": false
     },
     {
+     "model": "gpt-ada",
+     "score": 94.4,
+     "org": "OpenAI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-21",
+     "old": false
+    },
+    {
      "model": "gpt-6.1-sol",
      "score": 93.7,
      "org": "OpenAI",
@@ -4993,6 +5003,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-10-23",
+     "old": false
+    },
+    {
+     "model": "mistral-5-0-nano",
+     "score": 77.5,
+     "org": "Mistral AI,Nvidia",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-17",
      "old": false
     },
     {
@@ -5896,7 +5916,7 @@
      "old": true
     }
    ],
-   "latest": "2026-12-18",
+   "latest": "2026-12-21",
    "old_count": 5,
    "frontier_models": [
     "gpt-6-astra",
@@ -5936,6 +5956,36 @@
    ],
    "rows": [
     {
+     "model": "claude-sonnet-5-6",
+     "score": 100.0,
+     "org": "Anthropic",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-21",
+     "old": false
+    },
+    {
+     "model": "claude-opus-5-6",
+     "score": 100.0,
+     "org": "Anthropic",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-21",
+     "old": false
+    },
+    {
+     "model": "mistral-5-0-nano",
+     "score": 100.0,
+     "org": "Mistral AI,Nvidia",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-17",
+     "old": false
+    },
+    {
      "model": "mistral-5-0-flash",
      "score": 100.0,
      "org": "Mistral AI,Nvidia",
@@ -5963,6 +6013,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-11-04",
+     "old": false
+    },
+    {
+     "model": "gpt-ada",
+     "score": 100.0,
+     "org": "OpenAI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-21",
      "old": false
     },
     {
@@ -8746,7 +8806,7 @@
      "old": true
     }
    ],
-   "latest": "2026-12-18",
+   "latest": "2026-12-21",
    "old_count": 49,
    "frontier_models": [
     "gpt-6-astra",
@@ -13188,6 +13248,16 @@
      "old": false
     },
     {
+     "model": "gpt-ada",
+     "score": 96.4,
+     "org": "OpenAI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-21",
+     "old": false
+    },
+    {
      "model": "gemini-4-argon",
      "score": 96.4,
      "org": "Google DeepMind",
@@ -13595,6 +13665,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-12-01",
+     "old": false
+    },
+    {
+     "model": "mistral-5-0-nano",
+     "score": 91.4,
+     "org": "Mistral AI,Nvidia",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-17",
      "old": false
     },
     {
@@ -16198,7 +16278,7 @@
      "old": false
     }
    ],
-   "latest": "2026-12-18",
+   "latest": "2026-12-21",
    "old_count": 67,
    "frontier_models": [
     "gpt-6-astra",
@@ -16838,6 +16918,26 @@
      "old": false
     },
     {
+     "model": "claude-opus-5-6",
+     "score": 89.1,
+     "org": "Anthropic",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-21",
+     "old": false
+    },
+    {
+     "model": "gpt-ada",
+     "score": 78.9,
+     "org": "OpenAI",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-21",
+     "old": false
+    },
+    {
      "model": "gpt-6.2-astra",
      "score": 78.5,
      "org": "OpenAI",
@@ -16915,6 +17015,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-02-19",
+     "old": false
+    },
+    {
+     "model": "claude-sonnet-5-6",
+     "score": 72.4,
+     "org": "Anthropic",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-21",
      "old": false
     },
     {
@@ -17818,6 +17928,16 @@
      "old": false
     },
     {
+     "model": "mistral-5-0-nano",
+     "score": 14.7,
+     "org": "Mistral AI,Nvidia",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-17",
+     "old": false
+    },
+    {
      "model": "Qwen4-35B-A3B",
      "score": 12.9,
      "org": "Alibaba",
@@ -17978,7 +18098,7 @@
      "old": false
     }
    ],
-   "latest": "2026-12-18",
+   "latest": "2026-12-21",
    "old_count": 4,
    "frontier_models": [
     "gpt-6-astra",
