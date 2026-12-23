@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-22 08:35 UTC",
- "cutoff": "2024-12-22",
+ "updated_at": "2026-12-23 08:29 UTC",
+ "cutoff": "2024-12-23",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -96,6 +96,17 @@
    ],
    "rows": [
     {
+     "model": "Claude Opus 5.6",
+     "org": "Anthropic",
+     "released": "2026-12-21",
+     "n": 3,
+     "AIME": 100.0,
+     "ARC-2": 95.4,
+     "SimpleQA": 89.1,
+     "old": false,
+     "recent_frontier": true
+    },
+    {
      "model": "Claude Fable 5.2",
      "org": "Anthropic",
      "released": "2026-11-09",
@@ -121,22 +132,25 @@
      "recent_frontier": false
     },
     {
-     "model": "claude-sonnet-5-6",
+     "model": "Claude Sonnet 5.6",
      "org": "Anthropic",
      "released": "2026-12-21",
-     "n": 2,
+     "n": 3,
      "AIME": 100.0,
+     "ARC-2": 92.1,
      "SimpleQA": 72.4,
      "old": false,
      "recent_frontier": false
     },
     {
-     "model": "claude-opus-5-6",
-     "org": "Anthropic",
-     "released": "2026-12-21",
-     "n": 2,
+     "model": "gemini-helium",
+     "org": "Google DeepMind",
+     "released": "2026-12-18",
+     "n": 4,
+     "FMath": 88.8,
      "AIME": 100.0,
-     "SimpleQA": 89.1,
+     "GPQA": 93.6,
+     "SimpleQA": 72.7,
      "old": false,
      "recent_frontier": false
     },
@@ -534,13 +548,15 @@
     }
    ],
    "frontier_models": [
-    "Claude Fable 5.2"
+    "Claude Fable 5.2",
+    "Claude Opus 5.6"
    ],
-   "frontier_count": 1,
+   "frontier_count": 2,
    "recent_frontier_models": [
+    "Claude Opus 5.6",
     "Claude Fable 5.2"
    ],
-   "recent_frontier_count": 1,
+   "recent_frontier_count": 2,
    "featured": true,
    "old_count": 0,
    "latest": "2026-12-21"
@@ -4816,6 +4832,16 @@
      "old": false
     },
     {
+     "model": "gemini-helium",
+     "score": 88.8,
+     "org": "Google DeepMind",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-18",
+     "old": false
+    },
+    {
      "model": "claude-sonnet-5-5",
      "score": 88.8,
      "org": "Anthropic",
@@ -5973,6 +5999,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-12-21",
+     "old": false
+    },
+    {
+     "model": "gemini-helium",
+     "score": 100.0,
+     "org": "Google DeepMind",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-18",
      "old": false
     },
     {
@@ -8868,6 +8904,16 @@
      "old": false
     },
     {
+     "model": "Claude Opus 5.6",
+     "score": 95.4,
+     "org": "Anthropic",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-21",
+     "old": false
+    },
+    {
      "model": "GPT-6 Astra",
      "score": 95.0,
      "org": "OpenAI",
@@ -8945,6 +8991,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-11-12",
+     "old": false
+    },
+    {
+     "model": "Claude Sonnet 5.6",
+     "score": 92.1,
+     "org": "Anthropic",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-21",
      "old": false
     },
     {
@@ -10298,7 +10354,7 @@
      "old": false
     }
    ],
-   "latest": "2026-12-11",
+   "latest": "2026-12-21",
    "old_count": 4,
    "frontier_models": [
     "Claude Fable 5",
@@ -10306,6 +10362,7 @@
     "Claude Fable 5.2",
     "Claude Opus 5",
     "Claude Opus 5.5",
+    "Claude Opus 5.6",
     "GPT-5.6 Sol",
     "GPT-6 Astra",
     "GPT-6 Astra (None)",
@@ -10315,8 +10372,9 @@
     "Qwen3.8-27B",
     "Qwen3.8-27B (None)"
    ],
-   "frontier_count": 13,
+   "frontier_count": 14,
    "recent_frontier_models": [
+    "Claude Opus 5.6",
     "GPT-6 Astra",
     "Claude Fable 5.2",
     "Claude Opus 5.5",
@@ -10331,7 +10389,7 @@
     "Qwen3.8-27B",
     "Qwen3.8-27B (None)"
    ],
-   "recent_frontier_count": 13,
+   "recent_frontier_count": 14,
    "featured": true
   },
   {
@@ -10478,6 +10536,16 @@
      "old": false
     },
     {
+     "model": "Claude Opus 5.6",
+     "score": 98.5,
+     "org": "Anthropic",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-21",
+     "old": false
+    },
+    {
      "model": "Gemini 3.1 Pro (Preview)",
      "score": 98.0,
      "org": "Google DeepMind",
@@ -10525,6 +10593,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-11-17",
+     "old": false
+    },
+    {
+     "model": "Claude Sonnet 5.6",
+     "score": 97.5,
+     "org": "Anthropic",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-21",
      "old": false
     },
     {
@@ -11908,7 +11986,7 @@
      "old": false
     }
    ],
-   "latest": "2026-12-11",
+   "latest": "2026-12-21",
    "old_count": 4,
    "frontier_models": [
     "Claude Fable 5",
@@ -11916,6 +11994,7 @@
     "Claude Fable 5.2",
     "Claude Opus 5",
     "Claude Opus 5.5",
+    "Claude Opus 5.6",
     "GPT-5.6 Sol",
     "GPT-6 Astra",
     "GPT-6 Astra (None)",
@@ -11925,13 +12004,14 @@
     "Qwen3.8-27B",
     "Qwen3.8-27B (None)"
    ],
-   "frontier_count": 13,
+   "frontier_count": 14,
    "recent_frontier_models": [
     "Claude Fable 5",
     "GPT-6 Astra",
     "Claude Opus 5.5",
     "Gemini 3.8 Flash",
     "Claude Fable 5.2",
+    "Claude Opus 5.6",
     "GPT-5.6 Sol",
     "Claude Opus 5",
     "Claude Fable 5.1",
@@ -11941,7 +12021,7 @@
     "GPT-6 Astra (None)",
     "Qwen3.8-27B (None)"
    ],
-   "recent_frontier_count": 13,
+   "recent_frontier_count": 14,
    "featured": true
   },
   {
@@ -11988,6 +12068,16 @@
      "old": false
     },
     {
+     "model": "claude-opus-5-6",
+     "score": 0.9,
+     "org": "Anthropic",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-21",
+     "old": false
+    },
+    {
      "model": "gemini-4-carbon",
      "score": 0.9,
      "org": "Google DeepMind",
@@ -12015,6 +12105,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-11-12",
+     "old": false
+    },
+    {
+     "model": "claude-sonnet-5-6",
+     "score": 0.9,
+     "org": "Anthropic",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-21",
      "old": false
     },
     {
@@ -13168,7 +13268,7 @@
      "old": true
     }
    ],
-   "latest": "2026-12-11",
+   "latest": "2026-12-21",
    "old_count": 17,
    "frontier_models": [
     "gpt-6-astra",
@@ -13485,6 +13585,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-04-23",
+     "old": false
+    },
+    {
+     "model": "gemini-helium",
+     "score": 93.6,
+     "org": "Google DeepMind",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-18",
      "old": false
     },
     {
@@ -17015,6 +17125,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-02-19",
+     "old": false
+    },
+    {
+     "model": "gemini-helium",
+     "score": 72.7,
+     "org": "Google DeepMind",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-18",
      "old": false
     },
     {
@@ -20584,7 +20704,7 @@
      "fact": 90.4,
      "answer": 99.6,
      "words": 104.2,
-     "released": "2025-12-14",
+     "released": null,
      "old": false
     },
     {
