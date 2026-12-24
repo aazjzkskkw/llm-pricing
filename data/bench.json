@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23 08:29 UTC",
- "cutoff": "2024-12-23",
+ "updated_at": "2026-12-24 08:27 UTC",
+ "cutoff": "2024-12-24",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -1946,16 +1946,6 @@
      "old": false
     },
     {
-     "model": "claude-opus-4-6",
-     "score": 69.9,
-     "org": "Anthropic",
-     "agent": "Droid",
-     "pass4": null,
-     "cost": null,
-     "released": "2026-02-05",
-     "old": false
-    },
-    {
      "model": "Gemini 3 Pro",
      "score": 69.4,
      "org": "Google DeepMind",
@@ -2007,16 +1997,6 @@
     },
     {
      "model": "Claude Opus 4.5",
-     "score": 63.1,
-     "org": "Anthropic",
-     "agent": "Droid",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-11-24",
-     "old": false
-    },
-    {
-     "model": "claude-opus-4-5-20251101",
      "score": 63.1,
      "org": "Anthropic",
      "agent": "Droid",
@@ -2216,16 +2196,6 @@
      "old": false
     },
     {
-     "model": "claude-sonnet-4-5-20250929",
-     "score": 42.8,
-     "org": "Anthropic",
-     "agent": "Terminus 2",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-09-29",
-     "old": false
-    },
-    {
      "model": "Claude 4.5 Sonnet",
      "score": 42.7,
      "org": "Anthropic",
@@ -2263,16 +2233,6 @@
      "pass4": null,
      "cost": null,
      "released": "2025-12-01",
-     "old": false
-    },
-    {
-     "model": "claude-opus-4-1-20250805",
-     "score": 38.0,
-     "org": "Anthropic",
-     "agent": "Terminus 2",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-08-05",
      "old": false
     },
     {
@@ -2383,16 +2343,6 @@
      "pass4": null,
      "cost": null,
      "released": "2025-10-27",
-     "old": false
-    },
-    {
-     "model": "claude-haiku-4-5-20251001",
-     "score": 29.8,
-     "org": "Anthropic",
-     "agent": "Mini-SWE-Agent",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-10-15",
      "old": false
     },
     {
@@ -2516,16 +2466,6 @@
      "old": false
     },
     {
-     "model": "gpt-oss-120b",
-     "score": 18.7,
-     "org": "OpenAI",
-     "agent": "Terminus 2",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-08-05",
-     "old": false
-    },
-    {
      "model": "GPT-OSS-120B",
      "score": 18.7,
      "org": "OpenAI",
@@ -2573,16 +2513,6 @@
      "pass4": null,
      "cost": null,
      "released": "2026-02-24",
-     "old": false
-    },
-    {
-     "model": "gpt-oss-20b",
-     "score": 3.4,
-     "org": "OpenAI",
-     "agent": "Mini-SWE-Agent",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-08-05",
      "old": false
     },
     {
@@ -2708,16 +2638,6 @@
      "old": false
     },
     {
-     "model": "deepseek-reasoner",
-     "score": 74.2,
-     "org": "DeepSeek",
-     "agent": null,
-     "pass4": null,
-     "cost": null,
-     "released": "2025-12-01",
-     "old": false
-    },
-    {
      "model": "gemini-2.5-pro-exp-03-25",
      "score": 72.9,
      "org": "Google DeepMind",
@@ -2785,16 +2705,6 @@
      "pass4": null,
      "cost": null,
      "released": "2025-09-29",
-     "old": false
-    },
-    {
-     "model": "deepseek-chat",
-     "score": 70.2,
-     "org": "DeepSeek",
-     "agent": null,
-     "pass4": null,
-     "cost": null,
-     "released": "2025-12-01",
      "old": false
     },
     {
@@ -3268,7 +3178,7 @@
      "old": true
     }
    ],
-   "latest": "2025-12-01",
+   "latest": "2025-09-29",
    "old_count": 13,
    "frontier_models": [],
    "frontier_count": 0,
@@ -9494,7 +9404,7 @@
      "old": false
     },
     {
-     "model": "Gemini 3 Flash Preview",
+     "model": "Gemini 3 Flash (Preview,",
      "score": 33.6,
      "org": "Google DeepMind",
      "agent": null,
@@ -10736,16 +10646,6 @@
      "old": false
     },
     {
-     "model": "Claude Opus 4.6 (High, 120k thinking)",
-     "score": 94.0,
-     "org": "Anthropic",
-     "agent": null,
-     "pass4": null,
-     "cost": null,
-     "released": "2026-02-05",
-     "old": false
-    },
-    {
      "model": "GPT-5.4",
      "score": 93.7,
      "org": "OpenAI",
@@ -11016,7 +10916,7 @@
      "old": false
     },
     {
-     "model": "Gemini 3 Flash Preview",
+     "model": "Gemini 3 Flash (Preview,",
      "score": 84.7,
      "org": "Google DeepMind",
      "agent": null,
