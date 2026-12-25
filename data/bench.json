@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24 08:27 UTC",
- "cutoff": "2024-12-24",
+ "updated_at": "2026-12-25 08:43 UTC",
+ "cutoff": "2024-12-25",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -1926,16 +1926,6 @@
      "old": false
     },
     {
-     "model": "gemini-3.1-pro-preview",
-     "score": 78.4,
-     "org": "Google DeepMind",
-     "agent": "Forge Code",
-     "pass4": null,
-     "cost": null,
-     "released": "2026-02-19",
-     "old": false
-    },
-    {
      "model": "Claude 4.6 Opus",
      "score": 72.1,
      "org": "Anthropic",
@@ -1967,16 +1957,6 @@
     },
     {
      "model": "GPT-5.2",
-     "score": 64.9,
-     "org": "OpenAI",
-     "agent": "Droid",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-12-11",
-     "old": false
-    },
-    {
-     "model": "gpt-5.2-2025-12-11",
      "score": 64.9,
      "org": "OpenAI",
      "agent": "Droid",
@@ -2026,16 +2006,6 @@
      "old": false
     },
     {
-     "model": "gpt-5.1-codex",
-     "score": 57.8,
-     "org": "OpenAI",
-     "agent": "Codex CLI",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-11-12",
-     "old": false
-    },
-    {
      "model": "GPT-5.1-Codex",
      "score": 57.8,
      "org": "OpenAI",
@@ -2076,16 +2046,6 @@
      "old": false
     },
     {
-     "model": "gemini-3-flash-preview",
-     "score": 51.0,
-     "org": "Google DeepMind",
-     "agent": "Gemini CLI",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-12-17",
-     "old": false
-    },
-    {
      "model": "GPT-5",
      "score": 49.6,
      "org": "OpenAI",
@@ -2093,26 +2053,6 @@
      "pass4": null,
      "cost": null,
      "released": "2025-08-07",
-     "old": false
-    },
-    {
-     "model": "gpt-5-2025-08-07",
-     "score": 49.6,
-     "org": "OpenAI",
-     "agent": "Codex CLI",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-08-07",
-     "old": false
-    },
-    {
-     "model": "gpt-5.1-2025-11-13",
-     "score": 47.6,
-     "org": "OpenAI",
-     "agent": "Terminus 2",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-11-13",
      "old": false
     },
     {
@@ -2156,16 +2096,6 @@
      "old": false
     },
     {
-     "model": "gpt-5-codex",
-     "score": 44.3,
-     "org": "OpenAI",
-     "agent": "Codex CLI",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-09-15",
-     "old": false
-    },
-    {
      "model": "Kimi K2.5",
      "score": 43.2,
      "org": "Moonshot",
@@ -2173,16 +2103,6 @@
      "pass4": null,
      "cost": null,
      "released": "2026-01-27",
-     "old": false
-    },
-    {
-     "model": "gpt-5.1-codex-mini",
-     "score": 43.1,
-     "org": "OpenAI",
-     "agent": "Codex CLI",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-11-12",
      "old": false
     },
     {
@@ -2266,16 +2186,6 @@
      "old": false
     },
     {
-     "model": "kimi-k2-thinking",
-     "score": 35.7,
-     "org": "Moonshot",
-     "agent": "Terminus 2",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-11-06",
-     "old": false
-    },
-    {
      "model": "Claude Haiku 4.5",
      "score": 35.5,
      "org": "Anthropic",
@@ -2316,26 +2226,6 @@
      "old": false
     },
     {
-     "model": "gemini-2.5-pro",
-     "score": 32.6,
-     "org": "Google DeepMind",
-     "agent": "Terminus 2",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-06-17",
-     "old": false
-    },
-    {
-     "model": "gpt-5-mini-2025-08-07",
-     "score": 31.9,
-     "org": "OpenAI",
-     "agent": "Codex CLI",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-08-07",
-     "old": false
-    },
-    {
      "model": "MiniMax M2",
      "score": 30.0,
      "org": "MiniMax",
@@ -2346,16 +2236,6 @@
      "old": false
     },
     {
-     "model": "Kimi-K2-Instruct",
-     "score": 27.8,
-     "org": "Moonshot",
-     "agent": "Terminus 2",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-07-12",
-     "old": false
-    },
-    {
      "model": "Kimi K2 Instruct",
      "score": 27.8,
      "org": "Moonshot",
@@ -2363,16 +2243,6 @@
      "pass4": null,
      "cost": null,
      "released": "2025-07-12",
-     "old": false
-    },
-    {
-     "model": "grok-4-0709",
-     "score": 27.2,
-     "org": "xAI",
-     "agent": "OpenHands",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-07-09",
      "old": false
     },
     {
@@ -2406,26 +2276,6 @@
      "old": false
     },
     {
-     "model": "grok-code-fast-1",
-     "score": 25.8,
-     "org": "xAI",
-     "agent": "Mini-SWE-Agent",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-08-28",
-     "old": false
-    },
-    {
-     "model": "Qwen3-Coder-480B-A35B-Instruct",
-     "score": 25.4,
-     "org": "Alibaba",
-     "agent": "OpenHands",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-07-31",
-     "old": false
-    },
-    {
      "model": "Qwen3.6-35B-A3B",
      "score": 24.6,
      "org": "Alibaba",
@@ -2437,16 +2287,6 @@
     },
     {
      "model": "GLM 4.6",
-     "score": 24.5,
-     "org": "Z.ai (Zhipu AI),Tsinghua University",
-     "agent": "Terminus 2",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-09-30",
-     "old": false
-    },
-    {
-     "model": "glm-4.6",
      "score": 24.5,
      "org": "Z.ai (Zhipu AI),Tsinghua University",
      "agent": "Terminus 2",
@@ -2476,16 +2316,6 @@
      "old": false
     },
     {
-     "model": "gemini-2.5-flash-preview-09-2025",
-     "score": 17.1,
-     "org": "Google DeepMind",
-     "agent": "Mini-SWE-Agent",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-09-25",
-     "old": false
-    },
-    {
      "model": "Gemini 2.5 Flash",
      "score": 17.1,
      "org": "Google DeepMind",
@@ -2493,16 +2323,6 @@
      "pass4": null,
      "cost": null,
      "released": "2025-06-17",
-     "old": false
-    },
-    {
-     "model": "gpt-5-nano-2025-08-07",
-     "score": 11.5,
-     "org": "OpenAI",
-     "agent": "Codex CLI",
-     "pass4": null,
-     "cost": null,
-     "released": "2025-08-07",
      "old": false
     },
     {
@@ -18840,7 +18660,7 @@
      "old": false
     },
     {
-     "model": "DeepSeek V4.1 Flash (Reasoning, Max Effort)",
+     "model": "DeepSeek V4.1 Flash",
      "score": 51.9,
      "org": "DeepSeek",
      "agent": null,
@@ -18860,16 +18680,6 @@
      "old": false
     },
     {
-     "model": "GLM-5.3-Flash",
-     "score": 51.6,
-     "org": "Z.ai (Zhipu AI)",
-     "agent": null,
-     "pass4": null,
-     "cost": null,
-     "released": "2026-08-20",
-     "old": false
-    },
-    {
      "model": "Claude Sonnet 5 (Adaptive Reasoning, Medium Effort)",
      "score": 51.6,
      "org": "Anthropic",
@@ -18877,6 +18687,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-06-30",
+     "old": false
+    },
+    {
+     "model": "GLM-5.3-Flash",
+     "score": 51.6,
+     "org": "Z.ai (Zhipu AI)",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-08-20",
      "old": false
     },
     {
