@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26 08:19 UTC",
- "cutoff": "2024-12-26",
+ "updated_at": "2026-12-27 08:26 UTC",
+ "cutoff": "2024-12-27",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -902,7 +902,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-26",
-     "old": false
+     "old": true
     },
     {
      "model": "claude-3-5-sonnet-20240620",
@@ -1026,7 +1026,7 @@
     }
    ],
    "latest": "2026-04-07",
-   "old_count": 14,
+   "old_count": 15,
    "frontier_models": [],
    "frontier_count": 0,
    "recent_frontier_models": [],
@@ -2705,7 +2705,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-26",
-     "old": false
+     "old": true
     },
     {
      "model": "gemini-2.5-flash-preview-04-17",
@@ -2999,7 +2999,7 @@
     }
    ],
    "latest": "2025-09-29",
-   "old_count": 13,
+   "old_count": 14,
    "frontier_models": [],
    "frontier_count": 0,
    "recent_frontier_models": [],
@@ -8019,7 +8019,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-26",
-     "old": false
+     "old": true
     },
     {
      "model": "phi-4",
@@ -8573,7 +8573,7 @@
     }
    ],
    "latest": "2026-12-21",
-   "old_count": 49,
+   "old_count": 50,
    "frontier_models": [
     "gpt-6-astra",
     "qwen3.8-27b",
@@ -12935,7 +12935,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-26",
-     "old": false
+     "old": true
     },
     {
      "model": "gemini-2.0-flash-exp",
@@ -12989,7 +12989,7 @@
     }
    ],
    "latest": "2026-12-21",
-   "old_count": 17,
+   "old_count": 18,
    "frontier_models": [
     "gpt-6-astra",
     "gpt-6-astra_promax",
@@ -15115,7 +15115,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-26",
-     "old": false
+     "old": true
     },
     {
      "model": "magistral-small-2506",
@@ -16109,7 +16109,7 @@
     }
    ],
    "latest": "2026-12-21",
-   "old_count": 67,
+   "old_count": 68,
    "frontier_models": [
     "gpt-6-astra",
     "qwen3.8-27b",
@@ -19517,7 +19517,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-26",
-     "old": false
+     "old": true
     },
     {
      "model": "Qwen3.5 122B A10B (Non-reasoning)",
@@ -19791,7 +19791,7 @@
     }
    ],
    "latest": "2026-11-10",
-   "old_count": 3,
+   "old_count": 4,
    "frontier_models": [
     "Claude Fable 5 (Max, Opus 4.8 Fallback)",
     "Claude Fable 5.1 (High, Default Fallback)",
