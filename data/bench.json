@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27 08:26 UTC",
- "cutoff": "2024-12-27",
+ "updated_at": "2026-12-28 09:29 UTC",
+ "cutoff": "2024-12-28",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -529,20 +529,6 @@
      "ARC-2": 94.2,
      "GPQA": 95.4,
      "SimpleQA": 73.9,
-     "old": false,
-     "recent_frontier": false
-    },
-    {
-     "model": "Claude Sonnet 5.5",
-     "org": "Anthropic",
-     "released": "2026-09-28",
-     "n": 6,
-     "WebDev": 1786.3,
-     "FMath": 88.8,
-     "AIME": 100.0,
-     "ARC-2": 83.9,
-     "GPQA": 95.6,
-     "SimpleQA": 46.5,
      "old": false,
      "recent_frontier": false
     }
