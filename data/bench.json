@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28 09:29 UTC",
- "cutoff": "2024-12-28",
+ "updated_at": "2026-12-29 09:14 UTC",
+ "cutoff": "2024-12-29",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -515,20 +515,6 @@
      "AIME": 98.3,
      "GPQA": 88.1,
      "SimpleQA": 20.0,
-     "old": false,
-     "recent_frontier": false
-    },
-    {
-     "model": "GPT-6.1 Sol",
-     "org": "OpenAI",
-     "released": "2026-09-29",
-     "n": 6,
-     "WebDev": 1758.7,
-     "FMath": 93.7,
-     "AIME": 100.0,
-     "ARC-2": 94.2,
-     "GPQA": 95.4,
-     "SimpleQA": 73.9,
      "old": false,
      "recent_frontier": false
     }
@@ -8870,6 +8856,16 @@
      "old": false
     },
     {
+     "model": "DeepSeek V4.1 Flash 1214",
+     "score": 80.8,
+     "org": "DeepSeek",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-14",
+     "old": false
+    },
+    {
      "model": "DeepSeek V4.1 Flash 1017",
      "score": 78.1,
      "org": "DeepSeek",
@@ -9700,6 +9696,16 @@
      "old": false
     },
     {
+     "model": "DeepSeek V4.1 Flash 1214 (None)",
+     "score": 1.7,
+     "org": "DeepSeek",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-14",
+     "old": false
+    },
+    {
      "model": "Qwen3.8-27B (None)",
      "score": 1.5,
      "org": "Alibaba",
@@ -10389,6 +10395,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-09-22",
+     "old": false
+    },
+    {
+     "model": "DeepSeek V4.1 Flash 1214",
+     "score": 95.5,
+     "org": "DeepSeek",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-14",
      "old": false
     },
     {
@@ -11549,6 +11565,16 @@
      "pass4": null,
      "cost": null,
      "released": "2026-09-22",
+     "old": false
+    },
+    {
+     "model": "DeepSeek V4.1 Flash 1214 (None)",
+     "score": 8.3,
+     "org": "DeepSeek",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-14",
      "old": false
     },
     {
@@ -20266,7 +20292,7 @@
      "fact": 91.8,
      "answer": 99.6,
      "words": 62.6,
-     "released": "2026-03-03",
+     "released": null,
      "old": false
     },
     {
