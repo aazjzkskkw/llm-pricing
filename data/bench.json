@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29 09:14 UTC",
- "cutoff": "2024-12-29",
+ "updated_at": "2026-12-30 09:04 UTC",
+ "cutoff": "2024-12-30",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -118,6 +118,16 @@
      "SimpleQA": 94.0,
      "old": false,
      "recent_frontier": true
+    },
+    {
+     "model": "kimi-k3.2-flash",
+     "org": "Moonshot",
+     "released": "2026-12-22",
+     "n": 2,
+     "GPQA": 92.1,
+     "SimpleQA": 34.8,
+     "old": false,
+     "recent_frontier": false
     },
     {
      "model": "gpt-ada",
@@ -531,7 +541,7 @@
    "recent_frontier_count": 2,
    "featured": true,
    "old_count": 0,
-   "latest": "2026-12-21"
+   "latest": "2026-12-22"
   },
   {
    "id": "metr_time_horizons_external",
@@ -13470,6 +13480,16 @@
      "old": false
     },
     {
+     "model": "kimi-k3.2-flash",
+     "score": 92.1,
+     "org": "Moonshot",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-22",
+     "old": false
+    },
+    {
      "model": "glm-5.2",
      "score": 91.9,
      "org": "Z.ai (Zhipu AI)",
@@ -16120,7 +16140,7 @@
      "old": false
     }
    ],
-   "latest": "2026-12-21",
+   "latest": "2026-12-22",
    "old_count": 68,
    "frontier_models": [
     "gpt-6-astra",
@@ -17490,6 +17510,16 @@
      "old": false
     },
     {
+     "model": "kimi-k3.2-flash",
+     "score": 34.8,
+     "org": "Moonshot",
+     "agent": null,
+     "pass4": null,
+     "cost": null,
+     "released": "2026-12-22",
+     "old": false
+    },
+    {
      "model": "kimi-k2.5",
      "score": 34.3,
      "org": "Moonshot",
@@ -17950,7 +17980,7 @@
      "old": false
     }
    ],
-   "latest": "2026-12-21",
+   "latest": "2026-12-22",
    "old_count": 4,
    "frontier_models": [
     "gpt-6-astra",
