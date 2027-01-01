@@ -1,8 +1,22 @@
 {
- "updated_at": "2026-12-31 09:03 UTC",
+ "updated_at": "2027-01-01 09:27 UTC",
  "credit": "https://ytzzjx.github.io/",
- "count": 119,
+ "count": 121,
  "stations": [
+  {
+   "name": "outport.site",
+   "url": "https://outport.site/signup",
+   "kind": "公益站 / Discord 登录 / 每 6 分钟领 2000 万 tokens / 每日上限 2 亿",
+   "summary": "公益站：用 Discord 登录并确认已加入其 Discord 服务器（站方页面）；每 6 分钟可领取 2000 万 tokens，每账号每天最高 2 亿（站方页面）；每日积分在 UTC 00:00 重置，已兑换的推荐奖励代币一直有效直至使用（用户提供）。可用模型 deepseek/deepseek-v4.1-flash-1214-free（用户提供）；站方页面显示共 35 个模型、一个 API key 通用。",
+   "signup": "待确认（用户未说明注册赠送；站方页面只写邀请好友得 5000 万 tokens）",
+   "checkin": "每 6 分钟可领取 2000 万 tokens，每账号每天最高 2 亿（站方页面）；每日积分 UTC 00:00 重置（用户提供）",
+   "models": "deepseek/deepseek-v4.1-flash-1214-free（用户提供）；站方页面显示共 35 个模型（GLM 7、GPT 5、NVIDIA 4、Recursive 3、Provider 3、Upstage 2），一个 API key 通用；倍率与完整清单未核实",
+   "entry": "Discord 登录（站方页面：Continue with Discord），需先加入其 Discord 服务器 discord.gg/ZT5hgQA8R 并确认服务器访问；一个 Discord 账号对应一个公网 IP，永久严格执行（站方页面）。走邀请链接注册。",
+   "caveat": "一个 Discord 账号对应一个公网 IP，站方称永久严格执行以防刷号（站方页面）：同一 IP 下换 Discord 账号注册可能被拒，不要用代理或共享出口反复注册。站方页面有赞助广告位。领取规则、UTC 重置与代币有效期为站方页面或用户提供口径，以站内实际显示为准；是否有充值或付费入口、额度有效期、速率限制与条款未核实。",
+   "updated": "2026-12-30",
+   "status": "open",
+   "type": "charity"
+  },
   {
    "name": "API福利站",
    "url": "https://apixu.online/register",
@@ -1359,6 +1373,20 @@
    "caveat": "付费站。自动切换的具体策略待确认；L 站好评赠送我没领过，条件以站内说明为准。各渠道的智力状态以群内展示为准，可能滞后。站长称会主动检测渠道并对掺水或投毒退款，这是站方自述，我没有独立验证。",
    "updated": "2026-08-14",
    "status": "watch",
+   "type": "paid"
+  },
+  {
+   "name": "DJBapi",
+   "url": "https://djb.400djb.site/register",
+   "kind": "付费站 / 鸡蛋 / 注册送 $0.50 站内余额 / gpt 倍率 0.0001 / 邀请抽奖最高 $100",
+   "summary": "付费站（鸡蛋，展示在公益区）：新用户注册获 $0.50 站内余额（站方页面）；注册时在「邀请码」填写 T42XJG5XKQYM（用户提供）。开了 0.0001 的 gpt（用户提供）。邀请好友可抽最高 $100 永久余额，每天最多领取 100 次、未用机会自动保留；有效好友用付费兑换码充值，邀请人最高得 20% 站内余额分成（均为用户提供）。",
+   "signup": "$0.50 站内余额（站方页面：新用户获 $0.50 余额）",
+   "checkin": "待确认（用户未说明；站方注册页未提签到）",
+   "models": "gpt（用户提供：开了 0.0001 的 gpt）；完整清单与倍率未核实",
+   "entry": "邮箱注册：邮箱地址 + 6 位邮箱验证码（15 分钟内有效）+ 密码（至少 8 个字符），页面带验证码（站方页面）；注册时在「邀请码」填写 T42XJG5XKQYM（邀请码选填，仅注册时可填）。",
+   "caveat": "按鸡蛋对待：只薅注册送的 $0.50 站内余额，付费体验没验证过，充值请谨慎。注册赠送、0.0001 的 gpt、抽奖与分成规则均为用户提供或站方页面口径，以站内实际显示为准；模型清单、倍率细节、余额使用限制与有效期、抽奖与分成细则未核实。邀请码 T42XJG5XKQYM 只在注册时可填。",
+   "updated": "2026-12-30",
+   "status": "avoid",
    "type": "paid"
   },
   {

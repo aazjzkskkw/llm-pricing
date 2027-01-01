@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31 09:03 UTC",
- "cutoff": "2024-12-31",
+ "updated_at": "2027-01-01 09:27 UTC",
+ "cutoff": "2025-01-01",
  "credit": "Epoch AI, 'AI Benchmarking Hub', epoch.ai/benchmarks, CC-BY 4.0",
  "boards": [
   {
@@ -15817,7 +15817,7 @@
      "pass4": null,
      "cost": null,
      "released": "2024-12-31",
-     "old": false
+     "old": true
     },
     {
      "model": "DeepSeek-R1-Distill-Qwen-1.5B",
@@ -16141,7 +16141,7 @@
     }
    ],
    "latest": "2026-12-22",
-   "old_count": 68,
+   "old_count": 69,
    "frontier_models": [
     "gpt-6-astra",
     "qwen3.8-27b",
@@ -19971,7 +19971,7 @@
      "fact": 96.3,
      "answer": 80.7,
      "words": 120.9,
-     "released": "2025-01-10",
+     "released": null,
      "old": false
     },
     {
